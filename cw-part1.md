@@ -152,13 +152,13 @@ In Part 2, we will repeat our tests across days and devices, compare Android wit
 
 <div style="padding-left: 2em; text-indent: -2em;">
 
-ACM/IEEE-CS Joint Task Force (1999) *Software Engineering Code of Ethics and Professional Practice (Version 5.2)*. New York: ACM. Available at: <https://www.acm.org/code-of-ethics/software-engineering-code> (Accessed: [date]).
+ACM/IEEE-CS Joint Task Force (1999) *Software Engineering Code of Ethics and Professional Practice (Version 5.2)*. New York: ACM. Available at: <https://www.acm.org/code-of-ethics/software-engineering-code> (Accessed: 28 October 2026).
 
 Ausloos, J. (2020) *The Right to Erasure in EU Data Protection Law: From Individual Rights to Effective Protection*. Oxford: Oxford University Press.
 
-Bernama (2026) 'Highway users urged to use TuJu app during Aidilfitri to avoid congestion', *Bernama*, 13 March. Available at: <https://bernama.com/en/news.php?id=2534174> (Accessed: [date]).
+Bernama (2026) 'Highway users urged to use TuJu app during Aidilfitri to avoid congestion', *Bernama*, 13 March. Available at: <https://bernama.com/en/news.php?id=2534174> (Accessed: 28 October 2026).
 
-Carz Automedia (2025) 'TuJu app goes live with real-time traffic, toll and emergency tools', *Carz Automedia Malaysia*, November. Available at: <https://carz.com.my/2025/11/tuju-app-goes-live-with-real-time-traffic-toll-and-emergency-tools> (Accessed: [date]).
+Carz Automedia (2025) 'TuJu app goes live with real-time traffic, toll and emergency tools', *Carz Automedia Malaysia*, November. Available at: <https://carz.com.my/2025/11/tuju-app-goes-live-with-real-time-traffic-toll-and-emergency-tools> (Accessed: November 1 2026).
 
 de Montjoye, Y.-A., Hidalgo, C.A., Verleysen, M. and Blondel, V.D. (2013) 'Unique in the crowd: The privacy bounds of human mobility', *Scientific Reports*, 3, 1376.
 
@@ -200,11 +200,11 @@ Solove, D.J. (2006) 'A taxonomy of privacy', *University of Pennsylvania Law Rev
 
 Solove, D.J. (2013) 'Privacy self-management and the consent dilemma', *Harvard Law Review*, 126(7), pp. 1880–1903.
 
-TuJu (2023a) *Privacy Policy*. Available at: <https://www.tuju.my/policy/privacy> (Accessed: [date]).
+TuJu (2023a) *Privacy Policy*. Available at: <https://www.tuju.my/policy/privacy> (Accessed: October 27 2026).
 
-TuJu (2023b) *Account Deletion Policy*. Available at: [URL to be recorded] (Accessed: [date]).
+TuJu (2023b) *Account Deletion Policy*. Available at: [URL to be recorded] (Accessed: November 1 2026).
 
-TuJu (2026) *Terms & Conditions*. Available at: <https://www.tuju.my/policy/terms> (Accessed: [date]).
+TuJu (2026) *Terms & Conditions*. Available at: <https://www.tuju.my/policy/terms> (Accessed: October 29 2026).
 
 Utz, C., Degeling, M., Fahl, S., Schaub, F. and Holz, T. (2019) '(Un)informed consent: Studying GDPR consent notices in the field', in *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security (CCS)*. New York: ACM, pp. 973–990.
 
