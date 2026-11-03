@@ -1,4 +1,4 @@
-# TuJu Ethical Review – Part 1 Proposal
+# TuJu Ethical Review – Part 1 
 
 **COMP3041 Professional Ethics – Group O**
 
@@ -16,11 +16,7 @@
 
 Our group will review **TuJu**, a highway navigation app launched in November 2025 by the Malaysian Highway Authority (Lembaga Lebuhraya Malaysia, LLM) with Prosignal Consortium Sdn Bhd. TuJu provides navigation built on Google mapping data, live toll and traffic information, images from LLM's 33 highway CCTV cameras and an SOS assistance screen (Carz Automedia, 2025; Bernama, 2026). Its Privacy Policy also describes e-wallet toll payments (TuJu, 2023a).
 
-We shortlisted eleven Malaysian apps. We set aside UNM's attendance app, Instatt, because we expected many groups to choose it, then ranked the rest on ethical relevance, hands-on access and novelty. TuJu meets all three conditions in the coursework brief:
-
-- **Real and usable.** It is free on both app stores, and every member used it hands-on.
-- **Small and local.** It serves Malaysian highways only, is under a year old, and our Google Scholar searches found no academic studies of it. The module convenor also agreed it is an interesting case.
-- **Ethically relevant.** It collects precise location and identity-linked data, shows CCTV images of road users and describes sharing data with a government body.
+We shortlisted eleven Malaysian apps. We set aside UNM’s attendance app, Instatt, because we expected many groups to choose it, then ranked the rest based on ethical relevance, hands-on access and novelty. TuJu meets all three conditions in the coursework brief. It is real and usable, being free on both app stores, and every member used it hands-on. It is also small and local: it serves Malaysian highways only, is under a year old, and our Google Scholar searches found no academic studies of it, while the module convenor agreed it is an interesting case. Finally, it is ethically relevant, as it collects precise location and identity-linked data, shows CCTV images of road users and describes sharing data with a government body.
 
 Our personal reason for choosing TuJu is that it sits where government endorsement meets immature software. A deputy minister encouraged highway users to use it during festive travel (Bernama, 2026), yet our walkthrough found frozen camera feeds and unclear privacy controls. Its public-private ownership also blurs who is accountable, which we expect to test the limits of the SE Code.
 
@@ -46,7 +42,7 @@ Each issue is linked to a feature we observed, followed by a thematic review of 
 
 ### 3.1 Issue 1: Privacy and Security of the Real-Time Traffic CCTV Feed
 
-TuJu's Traffic Cam feature shows images from LLM's highway CCTV cameras to anyone using the app. These images show vehicles and potentially identifiable number plates or occupants, none of whom have agreed to appear in a public app. Users can capture the feed with their phone's built-in screenshot or screen-recording tools, and nothing in the app prevents or discourages this. During testing, one feed stayed frozen at the same timestamp (26 October 2026, 05:42:57) after we navigated away and returned, with no warning that it might be outdated. We found no statement of the feature's privacy risks in TuJu's Privacy Policy, Terms & Conditions or official website.
+TuJu's Traffic Cam feature shows images from LLM's highway CCTV cameras to anyone using the app. These images show vehicles and potentially identifiable number plates or occupants, none of whom have agreed to appear in a public app. Users can capture the feed with their phone's built-in screenshot or screen-recording tools, and nothing in the app prevents or discourages this. During testing, one feed stayed frozen at the same timestamp (26 October 2026, 05:42:57) after we navigated away and returned, with no warning that it might be outdated (Figures 1 and 2). We found no statement of the feature's privacy risks in TuJu's Privacy Policy, Terms & Conditions or official website.
 
 <img src="images/fig1.png" alt="Figure 1: Traffic Cam feed frozen at 26/10/2026 05:42:57" width="450">
 
@@ -62,11 +58,11 @@ Studies of identifiable video raise similar concerns. Golann et al. (2026) study
 
 ### 3.2 Issue 2: Informed Consent and Meaningful Choice over Secondary Data Uses
 
-TuJu bundles consent for essential navigation with consent for secondary uses such as advertising, analytics and government analysis. Its first-launch screen offers Google, Apple and email sign-in, with no guest option and no visible link to the Privacy Policy or Terms. After Apple sign-in, a &quot;User Tracking Permission&quot; screen listed fifteen data categories, including precise location, financial information and advertising data, and said data may be shared with a Malaysian government body for road-user analysis. Its only control was a **Continue** button. The App Store label declares data used for third-party advertising, marketing, analytics and personalisation, all "linked to identity", and its "manage your privacy choices" link opens the Deletion Policy rather than any preferences. The consent mechanism therefore offers acknowledgement rather than choice.
+TuJu bundles consent for essential navigation with consent for secondary uses such as advertising, analytics and government analysis. Its first-launch screen offers Google, Apple and email sign-in, with no guest option and no visible link to the Privacy Policy or Terms. After Apple sign-in, a &quot;User Tracking Permission&quot; screen listed fifteen data categories, including precise location, financial information and advertising data, and said data may be shared with a Malaysian government body for road-user analysis. Its only control was a **Continue** button. The App Store label declares data used for third-party advertising, marketing, analytics and personalisation, all "linked to identity", and its "manage your privacy choices" link opens the Deletion Policy rather than any preferences. The consent mechanism therefore offers acknowledgement rather than choice (Table 2).
 
 **Table 2. Screenshot evidence for Issue 2**
 
-| Screenshot | Explanation |
+| Screenshot | Description |
 | --- | --- |
 | <img src="images/fig3.png" alt="First-launch screen" width="200"> | First-launch screen offering Google, Apple and email sign-in, with no guest option and no link to the Privacy Policy or Terms. |
 | <img src="images/fig4.png" alt="User Tracking Permission screen" width="200"> | "User Tracking Permission" screen listing fifteen data categories, with only a Continue button and no way to refuse. |
@@ -78,11 +74,11 @@ Where Solove sees a structural problem, HCI research shows that design makes it 
 
 ### 3.3 Issue 3: Data Minimisation and Retention
 
-TuJu collects personal and location data beyond what navigation evidently requires, without stating how long it keeps it. Email registration makes full name, email, phone number and password mandatory, with the phone field fixed to a Malaysian prefix and no reason given for collecting the name or phone number. Apple sign-in with Hide My Email reached the map without asking for a phone number, which suggests it is not technically necessary. Precise Location was on by default, and TuJu's location explanation says location data is retained for analytics without stating a period. The Privacy Policy describes collecting navigation routes, claims shared location data is "anonymised and aggregated" without explaining how, and gives no routine retention periods.
+TuJu collects personal and location data beyond what navigation evidently requires, without stating how long it keeps it. Email registration makes full name, email, phone number and password mandatory, with the phone field fixed to a Malaysian prefix and no reason given for collecting the name or phone number. Apple sign-in with Hide My Email reached the map without asking for a phone number, which suggests it is not technically necessary. Precise Location was on by default, and TuJu's location explanation says location data is retained for analytics without stating a period. The Privacy Policy describes collecting navigation routes, claims shared location data is "anonymised and aggregated" without explaining how, and gives no routine retention periods (Table 3; Figure 3).
 
 **Table 3. Screenshot evidence for Issue 3**
 
-| Screenshot | Explanation |
+| Screenshot | Description |
 | --- | --- |
 | <img src="images/fig6.png" alt="Email registration form" width="200"> | Email registration form making full name, email, phone number and password mandatory, with the phone field fixed to the "MY" prefix. |
 | <img src="images/fig7.png" alt="Location permission explanation" width="200"> | Location permission explanation stating that location data is retained for analytics, with no retention period given. |
@@ -97,11 +93,11 @@ Retention makes this risk grow over time. Solove's (2006) taxonomy of privacy tr
 
 ### 3.4 Issue 4: User Control and the Right to Deletion
 
-TuJu offers a "Delete account" button and a published Deletion Policy describing a 30-day "soft deletion" period followed by permanent deletion (TuJu, 2023b). However, users who sign in with Google or Apple never create a TuJu password, yet the deletion form asks for a password and password confirmation, with no alternative verification method or explanation. The deletion guidance is also reached through a Settings item labelled "Data Security", which does not signal what it opens. The policy does not say whether copies held by third-party service providers are deleted too.
+TuJu offers a "Delete account" button and a published Deletion Policy describing a 30-day "soft deletion" period followed by permanent deletion (TuJu, 2023b). However, users who sign in with Google or Apple never create a TuJu password, yet the deletion form asks for a password and password confirmation, with no alternative verification method or explanation. The deletion guidance is also reached through a Settings item labelled "Data Security", which does not signal what it opens. The policy does not say whether copies held by third-party service providers are deleted too (Table 4).
 
 **Table 4. Screenshot evidence for Issue 4**
 
-| Screenshot | Explanation |
+| Screenshot | Description |
 | --- | --- |
 | <img src="images/fig9.png" alt="Account page with Delete account option" width="200"> | Account page showing the Delete account option (personal details redacted). |
 | <img src="images/fig10.png" alt="Password-only deletion form" width="200"> | Deletion form asking for a password after Google sign-in, although social sign-in users never create one. |
@@ -116,6 +112,8 @@ Even where deletion rights exist, they often fail in practice. Habib et al. (201
 Together, the four issues share one root: users have little say over their data, whether over who can see them (Issue 1), what they agreed to (Issue 2), how much is kept (Issue 3) or whether they can take it back (Issue 4). Because a government body and a private consortium run TuJu jointly, responsibility for each is unclear, which shapes the framework below.
 
 ### 4.1 SE Code clauses
+
+Table 5 maps each issue to the SE Code clauses it engages.
 
 **Table 5. SE Code clauses applied to each issue (ACM/IEEE-CS Joint Task Force, 1999)**
 
@@ -142,20 +140,13 @@ We expect the Code to be insufficient for **Issue 2**. TuJu's Terms name LLM and
 
 **Issues 1 and 4** show similar gaps: the Code sets no boundary between public security and privacy, and it is silent on deletion rights, which the operators' policy decides. Here too, the theories are needed to reach a judgement.
 
-## 5. Plan for Part 2
+## 5. Conclusion
 
-The investigation changed our expectations. We chose TuJu for its visible bugs, but the more serious concerns lay in consent, retention and deletion, which ordinary users rarely notice. Part 2 will strengthen each issue with repeated, systematic evidence and apply both theories in full (Table 6).
+TuJu is a government-endorsed app released while still at an early stage, and our investigation shows that its ethical problems go beyond visible bugs. Road users appear in public camera feeds without consent, users accept bundled data uses with no real choice, personal and location data is collected and kept without clear limits, and some users cannot easily delete their accounts. These four issues share one root: users have little control over their data, and TuJu's public-private ownership leaves it unclear who is responsible.
 
-**Table 6. Planned Part 2 work**
+The investigation also changed our expectations. We chose TuJu for its bugs, but the more serious concerns lay in consent, retention and deletion, which ordinary users rarely notice. The SE Code identifies the relevant duties, but cannot settle conflicts between public benefit and individual privacy when key decisions sit outside the engineers' control. Pairing utilitarianism with Kantian deontology gives us a way to weigh collective benefits while respecting individual rights.
 
-| Issue | Planned work | Owner |
-| --- | --- | --- |
-| 1 | Assess whether number plates or faces are readable; check for any access restrictions; repeat feed tests across days and devices. | Jian |
-| 2 | Capture the tracking notice; repeat onboarding on Android; test usability after refusing tracking and limiting location; compare the Google Play Data safety section with the App Store label. | Sophie |
-| 3 | Test whether a non-Malaysian phone number is accepted; email TuJu's enquiry address to ask for retention periods. | Sophie |
-| 4 | Test password recovery and the web dashboard for social sign-in users; count the steps needed to sign up versus delete an account. | Shah |
-| Safety features | Repeat tests of the SOS screen, Traffic Info page and destination search, which showed delays, a blank page and failed searches in Part 1; assess the implications for driver safety. | [To assign] |
-| All | Systematically analyse App Store and Google Play reviews; apply both theories in full; incorporate feedback on Part 1. | Whole group |
+In Part 2, we will repeat our tests across days and devices, compare Android with iOS, analyse app store reviews systematically and apply both theories in full to reach a judgement on each issue.
 
 ## References
 
