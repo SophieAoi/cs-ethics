@@ -64,17 +64,13 @@ Studies of identifiable video raise similar concerns. Golann et al. (2026) study
 
 TuJu bundles consent for essential navigation with consent for secondary uses such as advertising, analytics and government analysis. Its first-launch screen offers Google, Apple and email sign-in, with no guest option and no visible link to the Privacy Policy or Terms. After Apple sign-in, a &quot;User Tracking Permission&quot; screen listed fifteen data categories, including precise location, financial information and advertising data, and said data may be shared with a Malaysian government body for road-user analysis. Its only control was a **Continue** button. The App Store label declares data used for third-party advertising, marketing, analytics and personalisation, all "linked to identity", and its "manage your privacy choices" link opens the Deletion Policy rather than any preferences. The consent mechanism therefore offers acknowledgement rather than choice.
 
-<img src="images/fig3.png" alt="Figure 3: First-launch screen with no privacy or terms links" width="250">
+**Table 2. Screenshot evidence for Issue 2**
 
-*Figure 3: First-launch screen with no privacy or terms links*
-
-<img src="images/fig4.png" alt="Figure 4: &quot;User Tracking Permission&quot; screen with only a Continue button" width="250">
-
-*Figure 4: &quot;User Tracking Permission&quot; screen with only a Continue button*
-
-<img src="images/fig5.png" alt="Figure 5: App Store privacy label showing data used for advertising and analytics" width="250">
-
-*Figure 5: App Store privacy label showing data used for advertising and analytics*
+| Screenshot | Explanation |
+| --- | --- |
+| <img src="images/fig3.png" alt="First-launch screen" width="200"> | First-launch screen offering Google, Apple and email sign-in, with no guest option and no link to the Privacy Policy or Terms. |
+| <img src="images/fig4.png" alt="User Tracking Permission screen" width="200"> | "User Tracking Permission" screen listing fifteen data categories, with only a Continue button and no way to refuse. |
+| <img src="images/fig5.png" alt="App Store privacy label" width="200"> | App Store privacy label declaring data used for advertising, analytics and personalisation, all linked to identity. |
 
 This problem runs deeper than one app. Solove (2013) argues that "privacy self-management" fails because people cannot realistically judge the downstream consequences of agreeing to data collection. McDonald and Cranor (2008) support this, estimating that reading every privacy policy a person encounters would take about 200 hours a year. TuJu adds to that burden by hiding its policies until after registration.
 
@@ -84,17 +80,16 @@ Where Solove sees a structural problem, HCI research shows that design makes it 
 
 TuJu collects personal and location data beyond what navigation evidently requires, without stating how long it keeps it. Email registration makes full name, email, phone number and password mandatory, with the phone field fixed to a Malaysian prefix and no reason given for collecting the name or phone number. Apple sign-in with Hide My Email reached the map without asking for a phone number, which suggests it is not technically necessary. Precise Location was on by default, and TuJu's location explanation says location data is retained for analytics without stating a period. The Privacy Policy describes collecting navigation routes, claims shared location data is "anonymised and aggregated" without explaining how, and gives no routine retention periods.
 
-<img src="images/fig6.png" alt="Figure 6: Email registration form with mandatory fields and fixed &quot;MY&quot; prefix" width="250">
+**Table 3. Screenshot evidence for Issue 3**
 
-*Figure 6: Email registration form with mandatory fields and fixed &quot;MY&quot; prefix*
+| Screenshot | Explanation |
+| --- | --- |
+| <img src="images/fig6.png" alt="Email registration form" width="200"> | Email registration form making full name, email, phone number and password mandatory, with the phone field fixed to the "MY" prefix. |
+| <img src="images/fig7.png" alt="Location permission explanation" width="200"> | Location permission explanation stating that location data is retained for analytics, with no retention period given. |
 
-<img src="images/fig7.png" alt="Figure 7: Location permission explanation mentioning analytics retention" width="250">
+<img src="images/fig8.png" alt="Figure 3: Privacy Policy sections on data collection and sharing" width="450">
 
-*Figure 7: Location permission explanation mentioning analytics retention*
-
-<img src="images/fig8.png" alt="Figure 8: Privacy Policy sections on data collection and sharing" width="450">
-
-*Figure 8: Privacy Policy sections on data collection and sharing*
+*Figure 3: Privacy Policy sections on data collection and sharing*
 
 Location data is especially revealing. De Montjoye et al. (2013) showed that four spatio-temporal points were enough to uniquely identify 95% of individuals in a mobility dataset of 1.5 million people. Golle and Partridge (2009) found that home and work locations alone identify many people, and Ohm (2010) argues that anonymisation repeatedly fails to deliver the protection it promises. Route histories contain exactly these patterns, which contradicts the assumption in TuJu's policy, common across the industry, that anonymised and aggregated location data is safe.
 
@@ -104,17 +99,13 @@ Retention makes this risk grow over time. Solove's (2006) taxonomy of privacy tr
 
 TuJu offers a "Delete account" button and a published Deletion Policy describing a 30-day "soft deletion" period followed by permanent deletion (TuJu, 2023b). However, users who sign in with Google or Apple never create a TuJu password, yet the deletion form asks for a password and password confirmation, with no alternative verification method or explanation. The deletion guidance is also reached through a Settings item labelled "Data Security", which does not signal what it opens. The policy does not say whether copies held by third-party service providers are deleted too.
 
-<img src="images/fig9.png" alt="Figure 9: Account page with the Delete account option (personal details redacted)" width="250">
+**Table 4. Screenshot evidence for Issue 4**
 
-*Figure 9: Account page with the Delete account option (personal details redacted)*
-
-<img src="images/fig10.png" alt="Figure 10: Password-only deletion form shown after Google sign-in" width="250">
-
-*Figure 10: Password-only deletion form shown after Google sign-in*
-
-<img src="images/fig11.png" alt="Figure 11: Deletion Policy describing the 30-day soft deletion period" width="250">
-
-*Figure 11: Deletion Policy describing the 30-day soft deletion period*
+| Screenshot | Explanation |
+| --- | --- |
+| <img src="images/fig9.png" alt="Account page with Delete account option" width="200"> | Account page showing the Delete account option (personal details redacted). |
+| <img src="images/fig10.png" alt="Password-only deletion form" width="200"> | Deletion form asking for a password after Google sign-in, although social sign-in users never create one. |
+| <img src="images/fig11.png" alt="Deletion Policy" width="200"> | Deletion Policy describing the 30-day soft deletion period before permanent deletion. |
 
 In European law, Article 17 of the GDPR (European Union, 2016) makes erasure an individual right. Ausloos (2020) argues that this right gives consent its meaning, since consent that can never be withdrawn is not a real choice. Mayer-Schönberger (2009) adds that digital memory removes the natural "forgetting" that once protected people from their past, and location history is a clear example. Malaysia's PDPA is weaker: it grants rights of access (s.30) and correction (s.34), and its 2024 amendments (Malaysia, 2024) added data portability, but there is no general right to erasure. TuJu therefore sits in a gap where deletion depends on its operators' voluntary policy, which is exactly where engineers' choices matter most.
 
@@ -126,7 +117,7 @@ Together, the four issues share one root: users have little say over their data,
 
 ### 4.1 SE Code clauses
 
-**Table 2. SE Code clauses applied to each issue (ACM/IEEE-CS Joint Task Force, 1999)**
+**Table 5. SE Code clauses applied to each issue (ACM/IEEE-CS Joint Task Force, 1999)**
 
 | Issue | Clauses | Why they apply |
 | --- | --- | --- |
@@ -153,9 +144,9 @@ We expect the Code to be insufficient for **Issue 2**. TuJu's Terms name LLM and
 
 ## 5. Plan for Part 2
 
-The investigation changed our expectations. We chose TuJu for its visible bugs, but the more serious concerns lay in consent, retention and deletion, which ordinary users rarely notice. Part 2 will strengthen each issue with repeated, systematic evidence and apply both theories in full (Table 3).
+The investigation changed our expectations. We chose TuJu for its visible bugs, but the more serious concerns lay in consent, retention and deletion, which ordinary users rarely notice. Part 2 will strengthen each issue with repeated, systematic evidence and apply both theories in full (Table 6).
 
-**Table 3. Planned Part 2 work**
+**Table 6. Planned Part 2 work**
 
 | Issue | Planned work | Owner |
 | --- | --- | --- |
@@ -167,6 +158,8 @@ The investigation changed our expectations. We chose TuJu for its visible bugs, 
 | All | Systematically analyse App Store and Google Play reviews; apply both theories in full; incorporate feedback on Part 1. | Whole group |
 
 ## References
+
+<div style="padding-left: 2em; text-indent: -2em;">
 
 ACM/IEEE-CS Joint Task Force (1999) *Software Engineering Code of Ethics and Professional Practice (Version 5.2)*. New York: ACM. Available at: <https://www.acm.org/code-of-ethics/software-engineering-code> (Accessed: [date]).
 
@@ -225,3 +218,5 @@ TuJu (2026) *Terms & Conditions*. Available at: <https://www.tuju.my/policy/term
 Utz, C., Degeling, M., Fahl, S., Schaub, F. and Holz, T. (2019) '(Un)informed consent: Studying GDPR consent notices in the field', in *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security (CCS)*. New York: ACM, pp. 973–990.
 
 Woods, L. (2017) 'Automated number plate recognition: Data retention and the protection of privacy in public places', *Journal of Information Rights, Policy and Practice*, 2(1). doi:10.21039/irpandp.v2i1.35.
+
+</div>
