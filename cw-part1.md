@@ -85,7 +85,7 @@ TuJu collects personal and location data beyond what navigation evidently requir
 | <img src="images/fig13.png" alt="Privacy Policy section 1: Information We Collect" width="450"> | Privacy Policy section 1, "Information We Collect", listing navigation routes and usage patterns as collected data, with no retention period. |
 | <img src="images/fig14.png" alt="Privacy Policy section 2: How We Use Your Information" width="450"> | Privacy Policy section 2, "How We Use Your Information", listing open-ended purposes "including but not limited to" personalisation and behaviour analysis. |
 
-<img src="images/fig8.png" alt="Figure 3: Privacy Policy sections on data collection and sharing" width="450">
+<img src="images/fig8.png" alt="Figure 3: Privacy Policy sections on data collection and sharing" width="550">
 
 *Figure 3: Privacy Policy sections on data collection and sharing*
 
