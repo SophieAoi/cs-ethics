@@ -82,6 +82,8 @@ TuJu collects personal and location data beyond what navigation evidently requir
 | --- | --- |
 | <img src="images/fig6.png" alt="Email registration form" width="200"> | Email registration form making full name, email, phone number and password mandatory, with the phone field fixed to the "MY" prefix. |
 | <img src="images/fig7.png" alt="Location permission explanation" width="200"> | Location permission explanation stating that location data is retained for analytics, with no retention period given. |
+| <img src="images/fig13.png" alt="Privacy Policy sections 1 and 2" width="200"> | Privacy Policy sections 1–2, listing navigation routes as collected usage data and open-ended purposes "including but not limited to" personalisation and behaviour analysis, with no retention period. |
+| <img src="images/fig14.png" alt="Privacy Policy section 2: How We Use Your Information" width="200"> | Privacy Policy section 2, "How We Use Your Information", listing open-ended purposes "including but not limited to" personalisation and behaviour analysis. |
 
 <img src="images/fig8.png" alt="Figure 3: Privacy Policy sections on data collection and sharing" width="450">
 
@@ -136,17 +138,20 @@ The theories may disagree, which is useful for analysis. On Issue 1, a utilitari
 
 ### 4.3 Where the SE Code is insufficient
 
-We expect the Code to be insufficient for **Issue 2**. TuJu's Terms name LLM and Prosignal Consortium as joint operators (TuJu, 2026), so decisions about sharing data with government bodies or advertisers lie largely outside the engineers' control. Clauses 1.02 and 3.12 also pull in opposite directions: road-user analysis may serve the public good while weakening individual privacy, and the Code names both duties without ranking them.
+We expect the Code to be insufficient for Issue 2. TuJu's Terms name LLM and Prosignal Consortium as joint operators (TuJu, 2026; Figure 4), so decisions about sharing data with government bodies or advertisers lie largely outside the engineers' control. Clauses 1.02 and 3.12 also pull in opposite directions: road-user analysis may serve the public good while weakening individual privacy, and the Code names both duties without ranking them.
 
+<img src="images/fig12.png" alt="Figure 4: TuJu Terms and Conditions naming LLM and Prosignal Consortium as joint operators" width="450">
+
+Figure 4: TuJu Terms & Conditions naming LLM and Prosignal Consortium as joint operators
 **Issues 1 and 4** show similar gaps: the Code sets no boundary between public security and privacy, and it is silent on deletion rights, which the operators' policy decides. Here too, the theories are needed to reach a judgement.
 
 ## 5. Conclusion
 
 TuJu is a government-endorsed app released while still at an early stage, and our investigation shows that its ethical problems go beyond visible bugs. Road users appear in public camera feeds without consent, users accept bundled data uses with no real choice, personal and location data is collected and kept without clear limits, and some users cannot easily delete their accounts. These four issues share one root: users have little control over their data, and TuJu's public-private ownership leaves it unclear who is responsible.
 
-The investigation also changed our expectations. We chose TuJu for its bugs, but the more serious concerns lay in consent, retention and deletion, which ordinary users rarely notice. The SE Code identifies the relevant duties, but cannot settle conflicts between public benefit and individual privacy when key decisions sit outside the engineers' control. Pairing utilitarianism with Kantian deontology gives us a way to weigh collective benefits while respecting individual rights.
+The process also changed how we see our own future roles. As computer science students, we had treated defaults, consent screens and deletion forms as interface details. TuJu showed us that these small design choices decide how much control users have, and that an engineer who builds a Continue-only screen shares responsibility for it, even if the decision came from above. We also became aware of the limits of our own evidence: we can observe what TuJu shows users, but not what happens to their data afterwards. This makes us cautious about our conclusions, and it is why Part 2 must test our findings more systematically.
 
-In Part 2, we will repeat our tests across days and devices, compare Android with iOS, analyse app store reviews systematically and apply both theories in full to reach a judgement on each issue.
+In Part 2, we will strengthen this evidence by repeating our tests across days and devices, comparing Android with iOS and analysing app store reviews. We will then identify the stakeholders affected by each issue, including road users who never use the app, assess where TuJu meets, partly meets or breaks each SE Code clause, apply both theories to the same dilemma, and propose recommendations grounded in that analysis.
 
 ## References
 
@@ -158,7 +163,7 @@ Ausloos, J. (2020) *The Right to Erasure in EU Data Protection Law: From Individ
 
 Bernama (2026) 'Highway users urged to use TuJu app during Aidilfitri to avoid congestion', *Bernama*, 13 March. Available at: <https://bernama.com/en/news.php?id=2534174> (Accessed: 28 October 2026).
 
-Carz Automedia (2025) 'TuJu app goes live with real-time traffic, toll and emergency tools', *Carz Automedia Malaysia*, November. Available at: <https://carz.com.my/2025/11/tuju-app-goes-live-with-real-time-traffic-toll-and-emergency-tools> (Accessed: November 1 2026).
+Carz Automedia (2025) 'TuJu app goes live with real-time traffic, toll and emergency tools', *Carz Automedia Malaysia*, November. Available at: <https://carz.com.my/2025/11/tuju-app-goes-live-with-real-time-traffic-toll-and-emergency-tools> (Accessed: 1 November 2026).
 
 de Montjoye, Y.-A., Hidalgo, C.A., Verleysen, M. and Blondel, V.D. (2013) 'Unique in the crowd: The privacy bounds of human mobility', *Scientific Reports*, 3, 1376.
 
@@ -200,11 +205,11 @@ Solove, D.J. (2006) 'A taxonomy of privacy', *University of Pennsylvania Law Rev
 
 Solove, D.J. (2013) 'Privacy self-management and the consent dilemma', *Harvard Law Review*, 126(7), pp. 1880–1903.
 
-TuJu (2023a) *Privacy Policy*. Available at: <https://www.tuju.my/policy/privacy> (Accessed: October 27 2026).
+TuJu (2023a) *Privacy Policy*. Available at: <https://www.tuju.my/policy/privacy> (Accessed: 27 October 2026).
 
-TuJu (2023b) *Account Deletion Policy*. Available at: [URL to be recorded] (Accessed: November 1 2026).
+TuJu (2023b) *Account Deletion Policy*. Available at: https://www.tuju.my/policy/deletion (Accessed: 1 November 2026).
 
-TuJu (2026) *Terms & Conditions*. Available at: <https://www.tuju.my/policy/terms> (Accessed: October 29 2026).
+TuJu (2026) *Terms & Conditions*. Available at: <https://www.tuju.my/policy/terms> (Accessed: 29 October 2026).
 
 Utz, C., Degeling, M., Fahl, S., Schaub, F. and Holz, T. (2019) '(Un)informed consent: Studying GDPR consent notices in the field', in *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security (CCS)*. New York: ACM, pp. 973–990.
 
