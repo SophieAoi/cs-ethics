@@ -1,6 +1,6 @@
 # TuJu Ethical Review – Part 1 Proposal
 
-**COMP3041 Professional Ethics – Group O
+**COMP3041 Professional Ethics – Group O**
 
 | Name | StudentID |
 | --- | --- |
@@ -48,11 +48,11 @@ Each issue is linked to a feature we observed, followed by a thematic review of 
 
 TuJu's Traffic Cam feature shows images from LLM's highway CCTV cameras to anyone using the app. These images show vehicles and potentially identifiable number plates or occupants, none of whom have agreed to appear in a public app. Users can capture the feed with their phone's built-in screenshot or screen-recording tools, and nothing in the app prevents or discourages this. During testing, one feed stayed frozen at the same timestamp (26 October 2026, 05:42:57) after we navigated away and returned, with no warning that it might be outdated. We found no statement of the feature's privacy risks in TuJu's Privacy Policy, Terms & Conditions or official website.
 
-![Figure 1: Traffic Cam feed frozen at 26/10/2026 05:42:57](images/fig1.png)
+<img src="images/fig1.png" alt="Figure 1: Traffic Cam feed frozen at 26/10/2026 05:42:57" width="450">
 
 *Figure 1: Traffic Cam feed frozen at 26/10/2026 05:42:57*
 
-![Figure 2: Traffic Cam camera list or selection screen](images/fig2.png)
+<img src="images/fig2.png" alt="Figure 2: Traffic Cam camera list or selection screen" width="250">
 
 *Figure 2: Traffic Cam camera list or selection screen*
 
@@ -62,17 +62,17 @@ Studies of identifiable video raise similar concerns. Golann et al. (2026) study
 
 ### 3.2 Issue 2: Informed Consent and Meaningful Choice over Secondary Data Uses
 
-TuJu bundles consent for essential navigation with consent for secondary uses such as advertising, analytics and government analysis. Its first-launch screen offers Google, Apple and email sign-in, with no guest option and no visible link to the Privacy Policy or Terms. After Apple sign-in, a "User Tracking Permission" screen listed fifteen data categories, including precise location, financial information and advertising data, and said data may be shared with a Malaysian government body for road-user analysis. Its only control was a **Continue** button. The App Store label declares data used for third-party advertising, marketing, analytics and personalisation, all "linked to identity", and its "manage your privacy choices" link opens the Deletion Policy rather than any preferences. The consent mechanism therefore offers acknowledgement rather than choice.
+TuJu bundles consent for essential navigation with consent for secondary uses such as advertising, analytics and government analysis. Its first-launch screen offers Google, Apple and email sign-in, with no guest option and no visible link to the Privacy Policy or Terms. After Apple sign-in, a &quot;User Tracking Permission&quot; screen listed fifteen data categories, including precise location, financial information and advertising data, and said data may be shared with a Malaysian government body for road-user analysis. Its only control was a **Continue** button. The App Store label declares data used for third-party advertising, marketing, analytics and personalisation, all "linked to identity", and its "manage your privacy choices" link opens the Deletion Policy rather than any preferences. The consent mechanism therefore offers acknowledgement rather than choice.
 
-![Figure 3: First-launch screen with no privacy or terms links](images/fig3.png)
+<img src="images/fig3.png" alt="Figure 3: First-launch screen with no privacy or terms links" width="250">
 
 *Figure 3: First-launch screen with no privacy or terms links*
 
-![Figure 4: "User Tracking Permission" screen with only a Continue button](images/fig4.png)
+<img src="images/fig4.png" alt="Figure 4: &quot;User Tracking Permission&quot; screen with only a Continue button" width="250">
 
-*Figure 4: "User Tracking Permission" screen with only a Continue button*
+*Figure 4: &quot;User Tracking Permission&quot; screen with only a Continue button*
 
-![Figure 5: App Store privacy label showing data used for advertising and analytics](images/fig5.png)
+<img src="images/fig5.png" alt="Figure 5: App Store privacy label showing data used for advertising and analytics" width="250">
 
 *Figure 5: App Store privacy label showing data used for advertising and analytics*
 
@@ -84,15 +84,15 @@ Where Solove sees a structural problem, HCI research shows that design makes it 
 
 TuJu collects personal and location data beyond what navigation evidently requires, without stating how long it keeps it. Email registration makes full name, email, phone number and password mandatory, with the phone field fixed to a Malaysian prefix and no reason given for collecting the name or phone number. Apple sign-in with Hide My Email reached the map without asking for a phone number, which suggests it is not technically necessary. Precise Location was on by default, and TuJu's location explanation says location data is retained for analytics without stating a period. The Privacy Policy describes collecting navigation routes, claims shared location data is "anonymised and aggregated" without explaining how, and gives no routine retention periods.
 
-![Figure 6: Email registration form with mandatory fields and fixed "MY" prefix](images/fig6.png)
+<img src="images/fig6.png" alt="Figure 6: Email registration form with mandatory fields and fixed &quot;MY&quot; prefix" width="250">
 
-*Figure 6: Email registration form with mandatory fields and fixed "MY" prefix*
+*Figure 6: Email registration form with mandatory fields and fixed &quot;MY&quot; prefix*
 
-![Figure 7: Location permission explanation mentioning analytics retention](images/fig7.png)
+<img src="images/fig7.png" alt="Figure 7: Location permission explanation mentioning analytics retention" width="250">
 
 *Figure 7: Location permission explanation mentioning analytics retention*
 
-![Figure 8: Privacy Policy sections on data collection and sharing](images/fig8.png)
+<img src="images/fig8.png" alt="Figure 8: Privacy Policy sections on data collection and sharing" width="450">
 
 *Figure 8: Privacy Policy sections on data collection and sharing*
 
@@ -104,15 +104,15 @@ Retention makes this risk grow over time. Solove's (2006) taxonomy of privacy tr
 
 TuJu offers a "Delete account" button and a published Deletion Policy describing a 30-day "soft deletion" period followed by permanent deletion (TuJu, 2023b). However, users who sign in with Google or Apple never create a TuJu password, yet the deletion form asks for a password and password confirmation, with no alternative verification method or explanation. The deletion guidance is also reached through a Settings item labelled "Data Security", which does not signal what it opens. The policy does not say whether copies held by third-party service providers are deleted too.
 
-![Figure 9: Account page with the Delete account option (personal details redacted)](images/fig9.png)
+<img src="images/fig9.png" alt="Figure 9: Account page with the Delete account option (personal details redacted)" width="250">
 
 *Figure 9: Account page with the Delete account option (personal details redacted)*
 
-![Figure 10: Password-only deletion form shown after Google sign-in](images/fig10.png)
+<img src="images/fig10.png" alt="Figure 10: Password-only deletion form shown after Google sign-in" width="250">
 
 *Figure 10: Password-only deletion form shown after Google sign-in*
 
-![Figure 11: Deletion Policy describing the 30-day soft deletion period](images/fig11.png)
+<img src="images/fig11.png" alt="Figure 11: Deletion Policy describing the 30-day soft deletion period" width="250">
 
 *Figure 11: Deletion Policy describing the 30-day soft deletion period*
 
@@ -132,7 +132,7 @@ Together, the four issues share one root: users have little say over their data,
 | --- | --- | --- |
 | 1. CCTV feed | 1.03, 1.04, 3.10 | The feature diminishes road users' privacy (1.03); its risks are not disclosed in any public document (1.04); stale footage shown without warning suggests inadequate testing (3.10). |
 | 2. Consent | 3.12, 1.03, 1.06, 1.02 | Bundled consent removes users' ability to protect their privacy (3.12, 1.03); a "privacy choices" link that leads only to deletion guidance misrepresents the control available (1.06); government analysis and individual privacy must be balanced (1.02). |
-| 3. Minimisation | 3.12, 3.13, 2.05, 1.07 | Unexplained mandatory data and open-ended retention (3.12); analytics retention stretches the authorisation given for navigation (3.13); longer retention enlarges the impact of any breach (2.05); the fixed "MY" prefix may exclude foreign users (1.07). |
+| 3. Minimisation | 3.12, 3.13, 2.05, 1.07 | Unexplained mandatory data and open-ended retention (3.12); analytics retention stretches the authorisation given for navigation (3.13); longer retention enlarges the impact of any breach (2.05); the fixed &quot;MY&quot; prefix may exclude foreign users (1.07). |
 | 4. Deletion | 1.03, 3.12, 3.13, 2.05 | A deletion barrier for social sign-in users diminishes privacy (1.03, 3.12); data kept after a user tries to leave is used beyond its authorisation (3.13); undeleted third-party copies weaken confidentiality (2.05). |
 
 ### 4.2 Ethical theories
