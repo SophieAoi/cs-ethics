@@ -82,8 +82,8 @@ TuJu collects personal and location data beyond what navigation evidently requir
 | --- | --- |
 | <img src="images/fig6.png" alt="Email registration form" width="200"> | Email registration form making full name, email, phone number and password mandatory, with the phone field fixed to the "MY" prefix. |
 | <img src="images/fig7.png" alt="Location permission explanation" width="200"> | Location permission explanation stating that location data is retained for analytics, with no retention period given. |
-| <img src="images/fig13.png" alt="Privacy Policy sections 1 and 2" width="200"> | Privacy Policy sections 1–2, listing navigation routes as collected usage data and open-ended purposes "including but not limited to" personalisation and behaviour analysis, with no retention period. |
-| <img src="images/fig14.png" alt="Privacy Policy section 2: How We Use Your Information" width="200"> | Privacy Policy section 2, "How We Use Your Information", listing open-ended purposes "including but not limited to" personalisation and behaviour analysis. |
+| <img src="images/fig13.png" alt="Privacy Policy section 1: Information We Collect" width="450"> | Privacy Policy section 1, "Information We Collect", listing navigation routes and usage patterns as collected data, with no retention period. |
+| <img src="images/fig14.png" alt="Privacy Policy section 2: How We Use Your Information" width="450"> | Privacy Policy section 2, "How We Use Your Information", listing open-ended purposes "including but not limited to" personalisation and behaviour analysis. |
 
 <img src="images/fig8.png" alt="Figure 3: Privacy Policy sections on data collection and sharing" width="450">
 
