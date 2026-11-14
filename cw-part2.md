@@ -22,6 +22,16 @@ TuJu matters beyond its size because it is a public-private system. It is run jo
 
 In Part 1, we identified four ethical issues: the public CCTV feed, bundled consent for secondary data uses, data minimisation and retention, and barriers to account deletion. This report builds on those findings. We first identify the stakeholders affected by each issue, including road users who never use the app. We then assess where TuJu aligns with, partly meets or diverges from specific clauses of the SE Code of Ethics, and explain where the Code cannot resolve a dilemma. We apply utilitarianism and Kantian deontology to that dilemma and compare their conclusions. Finally, we reflect on where the two approaches conflict and make recommendations grounded in that analysis.
 
+## 4. Application of Ethics Theories
+# Issue 1: Public CCTV Feed
+SE Clauses: 1.03, 1.04, 3.10
+
+The SE codes identified outlined the software engineer’s duties regarding safety and testing. However, it does not mention the boundary between public surveillance (highway monitoring) and individual privacy rights in public space. Besides, it also provides no framework to determine whether exposing road users via live camera feeds crosses the line from public utility into invasive surveillance tool.
+
+Utilitarianism (Mill, 1863) suggests that we have to evaluate the collective benefits of traffic monitoring against the privacy cost to individual road users. Traffic monitoring indeed brings a bunch of benefits to the user. Firstly, users are able to identify the real-time condition of the road. With that, they can plan their route to avoid the bottlenecks brought by accidents, lane closure or heavy congestion. Some navigation apps show red lines for congested traffic but users are unable to estimate the traffic whether it is a minor slowdown or serious congestion. For example, multi-car pileups can cause serious congestion and users might want to detour and avoid that road. With real time camera feed, drivers can visually check the road condition and plan their trip accordingly. On the other hand, public feed’s cameras are usually angled wide or purposely kept at a moderate resolution so that users can only see the traffic flow without exposing personal details like plate numbers or driver faces. Therefore, benefits of traffic monitoring easily outweigh the privacy cost of the individual road users.
+
+Kantian deontology (Kant, 1785/1998) argues that simply exposing road users on public camera feeds without their consent is unethical. This treats individual road users merely as a means to public monitoring ends. This feature itself violated the civil liberties of the road users regardless of the aggregate utility. Therefore, Tuju should find an alternative way to express the traffic conditions.
+
 ## 5. Critical Reflection
 
 ## 6. Recommendations for Improving Ethical Standing
