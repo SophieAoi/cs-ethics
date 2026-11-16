@@ -22,6 +22,11 @@ TuJu matters beyond its size because it is a public-private system. It is run jo
 
 In Part 1, we identified four ethical issues: the public CCTV feed, bundled consent for secondary data uses, data minimisation and retention, and barriers to account deletion. This report builds on those findings. We first identify the stakeholders affected by each issue, including road users who never use the app. We then assess where TuJu aligns with, partly meets or diverges from specific clauses of the SE Code of Ethics, and explain where the Code cannot resolve a dilemma. We apply utilitarianism and Kantian deontology to that dilemma and compare their conclusions. Finally, we reflect on where the two approaches conflict and make recommendations grounded in that analysis.
 
+## 2. Involved Stakeholders
+
+
+
+
 ## 4. Application of Ethics Theories
 ### Issue 1: Public CCTV Feed
 SE Clauses: 1.03, 1.04, 3.10
