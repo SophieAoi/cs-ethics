@@ -37,6 +37,17 @@ Utilitarianism (Mill, 1863) suggests that we have to evaluate the collective ben
 
 Kantian deontology (Kant, 1785/1998) argues that simply exposing road users on public camera feeds without their consent is unethical. This treats individual road users merely as a means to public monitoring ends. This feature itself violated the civil liberties of the road users regardless of the aggregate utility. Therefore, Tuju should find an alternative way to express the traffic conditions.
 
+
+### Issue 2: Informed Consent and Meaningful Choice over Secondary Data Uses ###
+SE Clauses: 1.02, 1.03, 1.06, 3.12
+
+Clause 1.02 (serving the public good via government traffic analysis) and clause 3.12 (respect the user privacy through consent) are conflicting with each other. The two clauses pull in opposite directions yet the code provides no hierarchical weighting mechanism to decide which duty takes priority. However, data sharing with government bodies (Lembaga Lebuhraya Malaysia,LLM) or advertisers are mandated by operators and legal frameworks. The decision sits outside the engineer’s control.
+
+Kantian deontology (Kant, 1785/1998) establishes that a valid consent requires a real option to refuse. In Tuju, the onboarding screen shows only the “Continue” button to progress which forces the user to corporate and accept those permission otherwise they will have to be stuck on that screen. (Information Commissioner’s Office, 2023) states that If a user cannot deny or withdraw consent without losing access to the app or facing a penalty when the data isn't strictly necessary for the service, the consent is not freely given. Besides, Malaysia’s Personal Data Protection Act (PDPA) and General Data Protection Regulation (GDPR) also state that forced or passive consent makes data sharing unlawful. Therefore, Tuju is being seen as unethical in the way of requiring consent of data sharing.
+
+Utilitarianism (Mill, 1863) stands on weighing social benefits against individual harms. However, it is hard to justify data being used on commercial advertising. And also, the benefits brought by data sharing is accrued solely to the operators compared to users. Users gain access by agreeing the terms and conditions and give up the rights to their digital footprints, location pings and behavioral data. On the other side, operators own the application or system and capture user data by providing “free” access services. Advertisers usually pay operators to target this data. In the meanwhile, the operator takes the financial return while the advertiser gets the data and the user merely receives targeted ads. Therefore, utilitarianism complements Kantian deontology on weighing the social benefits and individual harms.
+
+
 ## 5. Critical Reflection
 
 ## 6. Recommendations for Improving Ethical Standing
