@@ -49,5 +49,22 @@ Utilitarianism (Mill, 1863) stands on weighing social benefits against individua
 
 
 ## 5. Critical Reflection
+<!-- OUTLINE (draft)
+- What the SE Code showed us, and where it stopped: no line between public monitoring and privacy (Issue 1), no ranking between 1.02 and 3.12 (Issue 2), silent on deletion (Issue 4)
+- What the theories added: they AGREE on Issues 2 & 3 (stronger case), CONFLICT on Issue 1 (CCTV) and partly on Issue 4 (deletion)
+- Where they conflict and which side the group takes and why: e.g. blurring CCTV may satisfy both theories
+- What this means for engineers when LLM/Prosignal make the decisions (Jian: decisions "outside the engineer's control" in Issues 2 & 4)
+- Limits of our evidence: we can't see backend data or server-side storage
+-->
 
 ## 6. Recommendations for Improving Ethical Standing
+<!-- OUTLINE (draft)
+- Issue 1 CCTV: blur plates/faces or lower the resolution; show "last updated" time and a warning when a feed is frozen; state privacy risks in the Privacy Policy (1.03, 1.04, 3.10)
+  (theory: compromise, since it keeps the utilitarian traffic benefit and meets Kant's objection)
+- Issue 2 Consent: separate switches for navigation vs ads/analytics/government sharing; add a "Decline" option; show Privacy Policy & Terms BEFORE sign-up; make "manage privacy choices" open real settings (1.02, 1.06, 3.12)
+  (theory: both agree, Kant = real choice; utilitarianism = the benefit currently goes only to operators)
+- Issue 3 Minimisation: make name & phone optional; allow non-Malaysian numbers; publish retention periods (PDPA s.10); explain "anonymised" (1.07, 2.05, 3.12, 3.13)
+  (theory: both agree, rule utilitarianism = less data, less breach harm; Kant = use data only for its stated purpose)
+- Issue 4 Deletion: keep the 30-day soft delete but say why; let Google/Apple users verify via their provider or an email code; rename "Data Security" to "Delete account"; let users delete saved data immediately (1.03, 2.05, 3.12, 3.13)
+  (theory: partial conflict, utilitarianism justifies the soft delete; Kant requires easy control)
+-->
