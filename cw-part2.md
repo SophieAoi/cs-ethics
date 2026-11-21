@@ -25,6 +25,15 @@ In Part 1, we identified four ethical issues: the public CCTV feed, bundled cons
 ## 2. Involved Stakeholders
 TuJu's ethical implications extend beyond its registered users, involving public authorities, private operators, software professionals, third party service providers and individuals who may never interact with the application. These stakeholders have different interests, responsibilities and levels of influence over the four issues identified in Part 1: public CCTV access, informed consent, data minimisation and retention, and account deletion. Understanding these differences is essential because the benefits of TuJu's services and the risks arising from its data practices are not necessarily experienced by the same individuals.
 
+2.1 Direct Users
+
+TuJu's direct users include daily commuters, occasional highway travellers and drivers accessing its navigation, traffic monitoring and emergency assistance features. Their primary interests are receiving reliable information, travelling safely and maintaining control over their personal data.
+
+The reliability of traffic information directly affects these users (Issue 1). During the Part 1 investigation, a CCTV feed continued displaying the timestamp 26 October 2026, 05:42:57 after investigators navigated away and returned (Figure 1). Although this does not establish that the feed was consistently outdated, it demonstrates that users could encounter potentially stale information without an accompanying warning. Drivers relying on such imagery might consequently misinterpret current road conditions, undermining the feature's intended benefit.
+
+Users also face concerns regarding informed consent and data minimisation (Issues 2 and 3). The observed tracking permission screen listed multiple categories of personal information but provided only a Continue button (Figure 4). Furthermore, email registration required personal details that were not consistently requested through Apple sign in (Figure 6). These observations raise questions about whether all requested information is necessary and whether users can meaningfully distinguish essential processing from secondary purposes such as analytics and advertising. The deletion process introduces a further concern (Issue 4): investigators encountered a password based deletion form after social sign in, potentially preventing users without a TuJu password from completing the process through the displayed route (Figure 10).
+
+The central conflict for direct users is therefore between the convenience of a government endorsed navigation service and the limited control offered over information collected through its use.
 
 
 ## 4. Application of Ethics Theories
