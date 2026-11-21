@@ -45,7 +45,11 @@ When we reopened one Traffic Cam feed, the timestamp still read 26 October 2026,
 
 A motorist in that queue may never open TuJu, yet anyone viewing Traffic Cam can save the image. The possibility that a number plate could be read matters under the privacy requirement in clause 1.03. We saw vehicles in the footage. We did not establish that anyone could identify a particular driver. Clause 1.04 asks engineers who recognise a danger to tell someone able to act on it. An engineer who found a readable plate, for example, could show the highway operator which camera angle exposed it. The public documents we reviewed gave no account of this risk. Whether engineers raised it internally remains unclear.
 
-### 3.2
+### 3.2 Consent and secondary data uses
+
+After Apple sign-in, we reached a screen that listed fifteen categories of data and said information might be shared with a Malaysian government body for road-user analysis. Its only button was “Continue”. Elsewhere, the App Store label declared identity-linked data uses including advertising. The store's link for managing privacy choices took us to the deletion policy. Under clause 1.06, a link should describe fairly what a user will find. Someone following this one to switch off advertising would instead learn how to close their account. [Part 1, Table 2](cw-part1.md#32-issue-2-informed-consent-and-meaningful-choice-over-secondary-data-uses)
+
+The iOS location prompt did offer a refusal. A driver could also grant access once. What we could not find on the tracking screen was a comparable choice about *why* TuJu could use the data. A driver might want directions and still object to advertising. This falls short of clause 3.12 and makes the design difficult to approve under clause 1.03. Clause 1.02 gives the operators a reason to consider what other road users might gain from traffic analysis. Finding where queues form is a plausible public benefit. It gives us little reason to link a driver's identity to advertising. The label tells us what the operator declared. We did not observe a transfer to an advertiser. [Part 1, location prompt](images/fig7.png)
 
 ### 3.3
 
