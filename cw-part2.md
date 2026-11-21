@@ -37,33 +37,19 @@ The central conflict for direct users is therefore between the convenience of a 
 
 ## 3. Analysis using the SE Code of Ethics
 
+We used the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice to assess four choices we encountered in TuJu. Our walkthrough mainly covered iOS version 1.5.5. It lets us judge what a driver could see and do. Questions about who accessed journey records or how the operators tested the app need other evidence. [Part 1, investigation methods](cw-part1.md#2-preliminary-investigation) · [ACM/IEEE-CS Code, version 5.2](https://www.computer.org/education/code-of-ethics)
 
-### 3.1
+### 3.1 Public CCTV feed
 
+When we reopened one Traffic Cam feed, the timestamp still read 26 October 2026, 05:42:57. A driver could check the time in the image, but TuJu gave no warning that the picture might be stale. That matters to someone checking whether a queue has cleared. Under clause 1.03, an engineer approving the feed needs grounds for trusting it to convey road conditions safely. The timestamp partly addresses that duty. Under clause 3.10, one useful test would be to interrupt the camera connection and reopen the feed. Could a driver tell at a glance that the last image was all TuJu had? We saw the problem on one feed and have no record of the team's internal tests. [Part 1, Figure 1](cw-part1.md#31-issue-1-privacy-and-security-of-the-real-time-traffic-cctv-feed)
 
-
-
-
+A motorist in that queue may never open TuJu, yet anyone viewing Traffic Cam can save the image. The possibility that a number plate could be read matters under the privacy requirement in clause 1.03. We saw vehicles in the footage. We did not establish that anyone could identify a particular driver. Clause 1.04 asks engineers who recognise a danger to tell someone able to act on it. An engineer who found a readable plate, for example, could show the highway operator which camera angle exposed it. The public documents we reviewed gave no account of this risk. Whether engineers raised it internally remains unclear.
 
 ### 3.2
 
-
-
-
-### 3.3 
-
-
+### 3.3
 
 ### 3.4
-
-
-
-
-
-
-
-
-
 
 ## 4. Application of Ethics Theories
 ### Issue 1: Public CCTV Feed
