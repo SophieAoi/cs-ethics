@@ -35,6 +35,35 @@ Users also face concerns regarding informed consent and data minimisation (Issue
 
 The central conflict for direct users is therefore between the convenience of a government endorsed navigation service and the limited control offered over information collected through its use.
 
+## 3. Analysis using the SE Code of Ethics
+
+
+### 3.1
+
+
+
+
+
+
+### 3.2
+
+
+
+
+### 3.3 
+
+
+
+### 3.4
+
+
+
+
+
+
+
+
+
 
 ## 4. Application of Ethics Theories
 ### Issue 1: Public CCTV Feed
