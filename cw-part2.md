@@ -51,7 +51,11 @@ After Apple sign-in, we reached a screen that listed fifteen categories of data 
 
 The iOS location prompt did offer a refusal. A driver could also grant access once. What we could not find on the tracking screen was a comparable choice about *why* TuJu could use the data. A driver might want directions and still object to advertising. This falls short of clause 3.12 and makes the design difficult to approve under clause 1.03. Clause 1.02 gives the operators a reason to consider what other road users might gain from traffic analysis. Finding where queues form is a plausible public benefit. It gives us little reason to link a driver's identity to advertising. The label tells us what the operator declared. We did not observe a transfer to an advertiser. [Part 1, location prompt](images/fig7.png)
 
-### 3.3
+### 3.3 Data minimisation and retention
+
+We reached the map using Apple's Hide My Email option without supplying a phone number. When we tried email registeration, TuJu required a full name and a number with a Malaysian prefix. The Apple route shows that the map can work with less personal information. Under clause 3.12, that puts the burden on the operator to explain why someone choosing email must disclose more. Clause 1.07 also asks engineers to consider barriers to access. A visitor driving on the same highways with a foreign number could get stuck at the email form. [Part 1, Table 3](cw-part1.md#33-issue-3-data-minimisation-and-retention)
+
+The location prompt said TuJu keeps location information for analytics. Neither the prompt nor the privacy policy gave a routine retention period. The policy says location data shared with mapping providers for navigation is anonymised and aggregated. It gives no equivalent assurance for journey records kept for analytics. Clause 3.13 asks whether that later use was properly authorised. A tap on “Allow Once” tells us when the driver allowed the app to obtain a location. It tells us little about how long they understood TuJu would keep it. Under clause 2.05, an engineer who can see confidential journey records has a duty to protect them. Repeated trips could reveal a person's home or workplace. We could assess what TuJu tells that person, but our walkthrough gave us no access to its retention schedules or staff permissions. [TuJu Privacy Policy, sections 1–4](https://www.tuju.my/policy/privacy)
 
 ### 3.4
 
