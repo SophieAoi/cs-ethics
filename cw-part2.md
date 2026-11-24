@@ -95,6 +95,11 @@ Finally, our conclusions are limited by the evidence available to us. We observe
 
 
 ## 6. Recommendations for Improving Ethical Standing
+Our recommendations follow from the ethical concerns identified above and the theories we applied to them. We distinguish between actions that TuJu's engineers can implement through technical changes and policy decisions that require the involvement of LLM and Prosignal. 
+
+**Issue 1: Public CCTV feed.**
+For the CCTV feed, we recommend that TuJu's engineers implement automatic blurring of vehicle registration plates and faces before CCTV images are displayed in the application. This would reduce the risk of identifying individuals through publicly accessible footage. They should also introduce an automatic warning when a CCTV feed stops updating, clearly informing users that the displayed footage may be outdated rather than relying on drivers to check the timestamp themselves (clauses 1.03, 3.10). The operators should also state the feature's privacy risks in the Privacy Policy (clause 1.04). As discussed in Section 5, blurring preserves the utilitarian benefit of allowing drivers to assess traffic conditions and incidents, while reducing the privacy intrusion that concerns Kantian deontology (Woods, 2017; Golann et al., 2026). 
+
 <!-- OUTLINE (draft)
 - Issue 1 CCTV: blur plates/faces or lower the resolution; show "last updated" time and a warning when a feed is frozen; state privacy risks in the Privacy Policy (1.03, 1.04, 3.10)
   (theory: compromise, since it keeps the utilitarian traffic benefit and meets Kant's objection)
