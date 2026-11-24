@@ -21,7 +21,7 @@ TuJu matters beyond its size because it is a public-private system. It is run jo
 ## 2. Involved Stakeholders
 TuJu's ethical implications extend beyond its registered users, involving public authorities, private operators, software professionals, third party service providers and individuals who may never interact with the application. These stakeholders have different interests, responsibilities and levels of influence over the four issues identified in Part 1: public CCTV access, informed consent, data minimisation and retention, and account deletion. Understanding these differences is essential because the benefits of TuJu's services and the risks arising from its data practices are not necessarily experienced by the same individuals.
 
-2.1 Direct Users
+## 2.1 Direct Users
 
 TuJu's direct users include daily commuters, occasional highway travellers and drivers accessing its navigation, traffic monitoring and emergency assistance features. Their primary interests are receiving reliable information, travelling safely and maintaining control over their personal data.
 
