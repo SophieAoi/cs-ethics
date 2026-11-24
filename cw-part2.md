@@ -33,6 +33,29 @@ The deletion process introduces a further concern (Issue 4). During the Part 1 i
 
 The central conflict for direct users is therefore between the convenience of a government endorsed navigation service and the limited control offered over information collected through its use.
 
+2.2 Operating Organisations
+
+The Malaysian Highway Authority (LLM) and Prosignal Consortium Sdn. Bhd. are the principal organisations associated with TuJu's operation. Their interests include improving highway management, maintaining service reliability and sustaining public confidence in the application. However, the public-private arrangement also creates questions about how responsibility for technical and data governance decisions is allocated.
+
+Making highway CCTV imagery accessible through TuJu may improve traffic awareness, but it also broadens access to surveillance information about road users (Issue 1). During the Part 1 investigation, a CCTV feed continued displaying an unchanged timestamp after investigators navigated away from the feature and returned. This raises a reliability concern for the organisations presenting this information, particularly because users were not shown a warning that the footage might be outdated. Meanwhile, TuJu's Privacy Policy describes the collection and sharing of location, transaction and usage information for navigation, operational and analytical purposes (TuJu, 2023a). These practices create potential benefits for service improvement while requiring appropriate safeguards for users' privacy (Issues 2 and 3).
+
+The allocation of responsibility becomes particularly important when users seek deletion (Issue 4). Although TuJu's Deletion Policy promises permanent deletion following a 30 day soft deletion period, the examined public documentation does not clearly explain which organisation oversees deletion across external service providers (TuJu, 2023b). This is a transparency concern rather than evidence that deletion requests are improperly handled.
+
+The organisations' interests may therefore conflict with those of users: broader information collection and sharing can support service development, while users benefit from minimisation, transparency and effective control. The investigation cannot determine the organisations' internal division of duties, but it identifies the need for clear accountability over these decisions.
+
+2.3 Software Developers and Maintenance Personnel
+
+Software developers, interface designers, testers and maintenance personnel influence how TuJu's functionality and privacy protections are implemented. Their interests include delivering reliable software, satisfying organisational requirements and maintaining professional standards.
+
+The unchanged CCTV timestamp observed during the Part 1 investigation raises questions about the detection and communication of outdated information (Issue 1). However, the investigation cannot determine whether the underlying cause involved the camera infrastructure, network connectivity or application software. The concern relevant to software professionals is therefore the absence of a visible indication that the displayed information might be stale, rather than an established failure by an individual developer.
+
+Interface decisions also influence users' privacy choices. The tracking permission screen, which presented multiple categories of personal information but offered only a Continue button, and the password based deletion form encountered following Google sign in demonstrate how interface and authentication design can restrict users' practical control over information (Issues 2 and 4). Registration requirements and data handling mechanisms similarly affect minimisation and retention (Issue 3).
+
+Nevertheless, technical involvement should not be confused with complete decision making authority. The module's discussion of accountability and responsibility distinguishes involvement in an outcome from responsibility for the decisions producing it. Developers may implement requirements established by management or public authorities, limiting their freedom to determine collection purposes or retention policies. Their professional responsibility therefore includes identifying foreseeable risks, communicating concerns and implementing appropriate safeguards within their authority, while organisational decision makers remain responsible for the requirements they approve.
+
+This distinction is important because attributing every observed problem solely to developers would overlook the organisational decisions shaping the system.
+
+
 ## 3. Analysis using the SE Code of Ethics
 
 We used the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice to assess four choices we encountered in TuJu. Our walkthrough mainly covered TuJu version 1.5.5 on iOS. It lets us judge what a driver could see and do. Questions about who accessed journey records or how the operators tested the app need other evidence. [Part 1, investigation methods](cw-part1.md#2-preliminary-investigation) · [ACM/IEEE-CS Code, version 5.2](https://www.computer.org/education/code-of-ethics)
