@@ -21,7 +21,7 @@ TuJu matters beyond its size because it is a public-private system. It is run jo
 ## 2. Involved Stakeholders
 TuJu's ethical implications extend beyond its registered users, involving public authorities, private operators, software professionals, third party service providers and individuals who may never interact with the application. These stakeholders have different interests, responsibilities and levels of influence over the four issues identified in Part 1: public CCTV access, informed consent, data minimisation and retention, and account deletion. Understanding these differences is essential because the benefits of TuJu's services and the risks arising from its data practices are not necessarily experienced by the same individuals.
 
-## 2.1 Direct Users
+### 2.1 Direct Users
 
 TuJu's direct users include daily commuters, occasional highway travellers and drivers accessing its navigation, traffic monitoring and emergency assistance features. Their primary interests are receiving reliable information, travelling safely and maintaining control over their personal data.
 
@@ -33,7 +33,7 @@ The deletion process introduces a further concern (Issue 4). During the Part 1 i
 
 The central conflict for direct users is therefore between the convenience of a government endorsed navigation service and the limited control offered over information collected through its use.
 
-2.2 Operating Organisations
+### 2.2 Operating Organisations
 
 The Malaysian Highway Authority (LLM) and Prosignal Consortium Sdn. Bhd. are the principal organisations associated with TuJu's operation. Their interests include improving highway management, maintaining service reliability and sustaining public confidence in the application. However, the public-private arrangement also creates questions about how responsibility for technical and data governance decisions is allocated.
 
@@ -43,7 +43,7 @@ The allocation of responsibility becomes particularly important when users seek 
 
 The organisations' interests may therefore conflict with those of users: broader information collection and sharing can support service development, while users benefit from minimisation, transparency and effective control. The investigation cannot determine the organisations' internal division of duties, but it identifies the need for clear accountability over these decisions.
 
-2.3 Software Developers and Maintenance Personnel
+### 2.3 Software Developers and Maintenance Personnel
 
 Software developers, interface designers, testers and maintenance personnel influence how TuJu's functionality and privacy protections are implemented. Their interests include delivering reliable software, satisfying organisational requirements and maintaining professional standards.
 
