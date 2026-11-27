@@ -122,27 +122,24 @@ Finally, our conclusions are limited by the evidence available to us. We observe
 ## 6. Recommendations for Improving Ethical Standing
 Our recommendations follow from the ethical concerns identified above and the theories we applied to them. We distinguish between actions that TuJu's engineers can implement through technical changes and policy decisions that require the involvement of LLM and Prosignal. 
 
-**Issue 1: Public CCTV feed.**
-
+**Issue 1: Public CCTV feed.**<br>
 For the CCTV feed, we recommend that TuJu's engineers implement automatic blurring of vehicle registration plates and faces before CCTV images are displayed in the application. This would reduce the risk of identifying individuals through publicly accessible footage. They should also introduce an automatic warning when a CCTV feed stops updating, clearly informing users that the displayed footage may be outdated rather than relying on drivers to check the timestamp themselves (clauses 1.03, 3.10). The operators should also state the feature's privacy risks in the Privacy Policy (clause 1.04). As discussed in Section 5, blurring preserves the utilitarian benefit of allowing drivers to assess traffic conditions and incidents, while reducing the privacy intrusion that concerns Kantian deontology (Woods, 2017; Golann et al., 2026). 
 
-**Issue 2: Consent and secondary data uses.**
-
+**Issue 2: Consent and secondary data uses.**<br>
 LLM and Prosignal should separate consent option for navigation, advertising, analytics and government data sharing. Users should be able to accept or decline each optional data use without being forced to agree all of them to access navigation. Engineers should also ensure that the Privacy Policy and Terms are presented before registration so users understand how their information will be collected and used (clause 3.12). Additionally, the App Store's "manage your privacy choice" link should direct users to the actual privacy settings rather than the Deletion Policy (clause 1.06). For government traffic planning, TuJu should share aggregated road-segment traffic counts instead of identifiable individual journeys, as this provides useful traffic information without unnecessarily exposing users' travel histories (clause 1.02). These recommendations are supported by both ethical theories,  Kantian deontology emphasises users' right to refuse optional data collection, while utilitarianism finds little benefit for users when identity-linked advertising mainly benefits operators and advertisers. 
 
-**Issue 3: Data minimisation and retention.**
-
+**Issue 3: Data minimisation and retention.**<br>
 TuJu should collect only the personal information necessary for its services. Since users who sign in through Apple can access the map without providing a phone number, email registration should also make names and phone numbers optional. The application should additionally accept international phone numbers to avoid excluding visitors from other countries (clauses 3.12, 1.07). Furthermore, the operators should limit and clearly state how long users' location and journey data are stored, in line with the PDPA's Retention Principle, which forbids keeping data longer than its purpose requires (Malaysia, 2010, s.10). They should also explain how analytics data is anonymised to help users understand how their personal information is protected (clause 3.13). These recommendations are supported by both ethical theories. Rule utilitarianism encourages collecting less personal information because reducing the amount of stored data also reduces potential harm in the event of a data breach. Meanwhile, Kantian deontology emphasises that users' personal information should only be collected and used for purposes they understand and have agreed to.
 
+**Issue 4: Account Deletion.**<br>
+TuJu's engineers should provide alternative methods for verifying account deletion requests, such as confirmation through Google or Apple, or a one-time verification code sent by email. This would avoid requiring users to enter a password they never created when registering through a third-party account (clauses 1.03, 3.12). The existing 30-day soft deletion period may be retained to allow users to recover their accounts and enable the operators to address potentially false incident reports. However, TuJu should clearly explain why this retention period is necessary and ensure that users' data is not used for any other purpose during this time (clause 3.13). The operators should also clarify whether data stored by third-party service providers is included in the deletion process (clause 2.05). These measures balance the utilitarian justification for retaining data temporarily with the Kantian principle that users should have meaningful control over their personal information. 
 
+**Table 1. Summary of recommendations**
 
-<!-- OUTLINE (draft)
-- Issue 1 CCTV: blur plates/faces or lower the resolution; show "last updated" time and a warning when a feed is frozen; state privacy risks in the Privacy Policy (1.03, 1.04, 3.10)
-  (theory: compromise, since it keeps the utilitarian traffic benefit and meets Kant's objection)
-- Issue 2 Consent: separate switches for navigation vs ads/analytics/government sharing; add a "Decline" option; show Privacy Policy & Terms BEFORE sign-up; make "manage privacy choices" open real settings (1.02, 1.06, 3.12)
-  (theory: both agree, Kant = real choice; utilitarianism = the benefit currently goes only to operators)
-- Issue 3 Minimisation: make name & phone optional; allow non-Malaysian numbers; publish retention periods (PDPA s.10); explain "anonymised" (1.07, 2.05, 3.12, 3.13)
-  (theory: both agree, rule utilitarianism = less data, less breach harm; Kant = use data only for its stated purpose)
-- Issue 4 Deletion: keep the 30-day soft delete but say why; let Google/Apple users verify via their provider or an email code; rename "Data Security" to "Delete account"; let users delete saved data immediately (1.03, 2.05, 3.12, 3.13)
-  (theory: partial conflict, utilitarianism justifies the soft delete; Kant requires easy control)
--->
+| Issue | Recommendation | Who acts | Theory basis |
+| --- | --- | --- | --- |
+| 1. CCTV feed | - Blur plates and faces<br>• Warn when a feed is stale<br>- Disclose privacy risks | Engineers; operators | Compromise between utilitarianism and Kant |
+| 2. Consent | - Separate opt-ins with a Decline option<br>- Show policies before sign-up<br>- Fix privacy-choices link<br>- Share road-segment counts | Operators decide; engineers build | Both theories agree |
+| 3. Minimisation | - Optional name and phone<br>- Accept foreign numbers<br>- Publish retention periods<br>- Explain anonymisation | Engineers; operators | Both theories agree |
+| 4. Deletion | - Provider or email verification<br>- State purpose of 30-day period<br>- Confirm third-party deletion | Engineers; operators | Partial conflict, balanced |
+
