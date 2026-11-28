@@ -19,9 +19,8 @@ TuJu is a highway navigation app launched in November 2025 by the Malaysian High
 TuJu matters beyond its size because it is a public-private system. It is run jointly by a government agency and a private consortium (TuJu, 2026), and it turns public infrastructure, such as highway cameras, into features of a consumer app. It also collects the same kinds of data as commercial apps, including precise location, identity-linked details and data used for advertising and analytics. This makes it a useful case for asking who is responsible when a state-endorsed app handles personal data, and what software engineers owe users when key decisions are made by their employers and public authorities. In Part 1, we identified four ethical issues: the public CCTV feed, bundled consent for secondary data uses, data minimisation and retention, and barriers to account deletion. This report builds on those findings. We first identify the stakeholders affected by each issue, including road users who never use the app. We then assess where TuJu aligns with, partly meets or diverges from specific clauses of the SE Code of Ethics, and explain where the Code cannot resolve a dilemma. We apply utilitarianism and Kantian deontology to that dilemma and compare their conclusions. Finally, we reflect on where the two approaches conflict and make recommendations grounded in that analysis.
 
 ## 2. Involved Stakeholders
-2. Involved Stakeholders
+
 TuJu affects far more people than its registered users. Following feedback on Part 1, we examined the events of October 2026. On 20 October the Prime Minister urged Malaysians to switch from Waze to TuJu, citing data security and personal data protection (Bernama, 2026b), and civil servants were barred from using Waze (Bernama, 2026c). TuJu became a nationally endorsed app with more than 700,000 downloads (The Sun, 2026), so state promotion and user autonomy are central to this section. Table 1 summarises each stakeholder. Our evidence describes observed behaviour and declared practice, not the operators' internal decisions.
-Table 1. TuJu's stakeholders
 
 **Table 1. TuJu's stakeholders**
 
@@ -41,30 +40,40 @@ Table 1. TuJu's stakeholders
 | PDP Commissioner | **Indirect** (regulator) | 2–4 | Limited reach over government data use (PDPA s.3) | PDPA | n/a |
 
 ### 2.1 Registered Drivers
-Drivers want reliable information and control over their data. The consent screen offers only Continue (Figure 1), so a driver who only wants traffic updates must also accept advertising, analytics and government analysis, all linked to their identity (Figure 2; Issue 2). Their location history, which can reveal where they live and work, is kept with no stated period (Figure 4; Issue 3). Two subgroups fare worse. Social sign-in users can join with one tap but may be unable to leave, since the deletion form asks for a password they never created (Figure 5; Issue 4). Non Malaysian drivers may be unable to register by email because of the fixed "MY" prefix (Figure 3), which pushes them towards social sign-in and the same deletion barrier.
+
+Drivers want reliable information and control over their data. The consent screen offers only Continue (Figure 1), so a driver who only wants traffic updates must also accept advertising, analytics and government analysis, all linked to their identity (Figure 2; Issue 2). Their location history, which can reveal where they live and work, is kept with no stated period (Figure 4; Issue 3). Two subgroups fare worse. Social sign-in users can join with one tap but may be unable to leave, since the deletion form asks for a password they never created (Figure 5; Issue 4). Non-Malaysian drivers may be unable to register by email because of the fixed "MY" prefix (Figure 3), which pushes them towards social sign-in and the same deletion barrier.
 
 ### 2.2 Civil Servants
+
 Civil servants who use Waze on official duty now face disciplinary action (Bernama, 2026c). They are not formally required to use TuJu, and the communications minister encouraged people to consider other local and foreign apps (Bernama, 2026d), but TuJu is the alternative the Prime Minister named. Their choice is therefore shaped by their employer under threat of discipline, and TuJu's consent screen states that their data may be shared with a government body (Figure 1). Their employer thus sits on both sides: it influences which app they use and may receive the data that app collects.
 
 ### 2.3 The State: Promoter, Operator and Data Recipient
+
 The state promotes TuJu through the Prime Minister and the National Security Council, operates it through LLM, which owns the CCTV network (Issue 1), and may receive its data (Figure 1; Issue 2). Its stated justification is data protection (Bernama, 2026b), but the PDPA does not apply to the Federal and State Governments (s.3). A driver who switches to TuJu for privacy reasons may therefore move their data from a private company that the PDPA covers to a government recipient that it does not. Experts likewise argued that local ownership alone does not guarantee digital sovereignty (Kamal, 2026). Because the same state asks for consent, endorses the app and receives the data, users have no independent party to rely on.
-The state's account is also inconsistent. While ministers presented TuJu as a Waze replacement, LLM's chairman said it "is not a navigation application like Waze" but a supplementary tool for toll road users and stranded motorists (Malay Mail, 2026). When the app failed, the Prime Minister apologised (The Vibes, 2026) and the government asked LLM and Prosignal to explain (Bernama, 2026d). With one arm promoting, another operating and a private partner sharing the blame, this is the problem of many hands (Birsch, 2004, p. 235).
+
+The state's account is also inconsistent. While ministers presented TuJu as a Waze replacement, LLM's chairman said it "is not a navigation application like Waze" but a supplementary tool for toll-road users and stranded motorists (Malay Mail, 2026). When the app failed, the Prime Minister apologised (The Vibes, 2026) and the government asked LLM and Prosignal to explain (Bernama, 2026d). With one arm promoting, another operating and a private partner sharing the blame, this is the problem of many hands (Birsch, 2004, p. 235).
 
 ### 2.4 Prosignal Consortium and Developers
-Prosignal developed TuJu under a 2022 memorandum of understanding with LLM (Bernama, 2026d). The App Store label declares third party advertising (Figure 2), yet LLM's chairman could not say whether TuJu earns income (Malay Mail, 2026), so drivers cannot tell whether their data serves road management or private revenue.
-Developers built the Continue only consent screen and the password only deletion form. Birsch (2004, p. 235) sets out three criteria for moral responsibility: a faulty causal contribution to the harm, intent or negligence, and knowledge of the likely consequences. Developers plausibly meet all three for the deletion barrier, which basic testing would reveal. However, Birsch also argues that a larger causal role in decision making brings greater responsibility (p. 238). Decisions about data collection, sharing and national promotion sat with the operators and the government, so developers bear less responsibility for Issues 2 and 3. The frozen feed in Figure 6, timestamped 26 October, falls within the post surge recovery period (Bernama, 2026e), yet users saw no warning.
+
+Prosignal developed TuJu under a 2022 memorandum of understanding with LLM (Bernama, 2026d). The App Store label declares third-party advertising (Figure 2), yet LLM's chairman could not say whether TuJu earns income (Malay Mail, 2026), so drivers cannot tell whether their data serves road management or private revenue.
+
+Developers built the Continue-only consent screen and the password-only deletion form. Birsch (2004, p. 235) sets out three criteria for moral responsibility: a faulty causal contribution to the harm, intent or negligence, and knowledge of the likely consequences. Developers plausibly meet all three for the deletion barrier, which basic testing would reveal. However, Birsch also argues that a larger causal role in decision-making brings greater responsibility (p. 238). Decisions about data collection, sharing and national promotion sat with the operators and the government, so developers bear less responsibility for Issues 2 and 3.
+
+The frozen feed in Figure 6, timestamped 26 October, falls within the post-surge recovery period (Bernama, 2026e), yet users saw no warning.
 
 ### 2.5 Business Partners and Third Parties
+
 By early November 2026, TuJu's Navigation button opened Google Maps on both Android and iOS (Chee, 2026), a change made after our Part 1 tests on version 1.5.5. The state promoted TuJu to keep movement data away from Waze, a Google subsidiary, yet TuJu now hands drivers' navigation to Google directly. Its advertising, analytics and payment partners are unnamed (Figure 2; TuJu, 2023a), and the Deletion Policy does not say whether their copies are deleted (TuJu, 2023b; Issue 4).
 
 ### 2.6 Indirect Stakeholders
-Road users on monitored highways never see TuJu's consent screen, yet their vehicles are shown to anyone with the app (Figures 6–7; Issue 1). Nissenbaum (2010) treats this move from traffic management to a public audience as a privacy harm in itself. CCTV viewing even stayed available while navigation was down (New Straits Times, 2026), so non users' exposure continued when users' main benefit did not.
+
+Road users on monitored highways never see TuJu's consent screen, yet their vehicles are shown to anyone with the app (Figures 6–7; Issue 1). Nissenbaum (2010) treats this move from traffic management to a public audience as a privacy harm in itself. CCTV viewing even stayed available while navigation was down (New Straits Times, 2026), so non-users' exposure continued when users' main benefit did not.
+
 The feature also enables potential misusers. Anyone can view live feeds without giving a reason, so someone who knows a person's route could watch for their vehicle, and a stale feed shown without warning could mislead drivers about incidents ahead. We observed neither, but both follow from features we tested.
 
 ### 2.7 Stakeholder Conflicts
+
 Those who decide how TuJu works gain its benefits: the state gains traffic data and support for its Waze policy, and Prosignal may gain advertising value. The costs fall on those with the least say: drivers without real choice, civil servants steered by their employer, and road users on camera. State promotion widens this gap by drawing more people into these practices. Because many of these decisions lie outside developers' control, Section 3 examines where the SE Code applies and where it cannot reach.
-
-
 
 ## 3. Analysis using the SE Code of Ethics
 
