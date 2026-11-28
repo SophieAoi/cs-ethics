@@ -55,6 +55,33 @@ Nevertheless, technical involvement should not be confused with complete decisio
 
 This distinction is important because attributing every observed problem solely to developers would overlook the organisational decisions shaping the system.
 
+### 2.4 Business Partners and Third-Party Service Providers
+
+TuJu's Privacy Policy identifies several categories of external organisations involved in its services, including mapping providers, toll operators, payment processors and cloud service providers (TuJu, 2023a). Their interests include delivering contracted services, processing necessary information and maintaining reliable integration with the application.
+
+Mapping services may require location information to provide navigation, while payment related organisations may process transaction information for toll services. However, the Privacy Policy also describes sharing information for operational purposes, raising questions about whether recipients and uses are sufficiently transparent to users (Issues 2 and 3). The policy states that navigation information shared with mapping providers is anonymised and aggregated, but the examined statements do not explain how those protections are implemented. Consequently, the investigation cannot independently establish the effectiveness of the stated safeguards.
+
+Third party involvement also complicates account deletion (Issue 4). Although the published Deletion Policy describes permanent deletion after 30 days, it does not explicitly clarify whether previously shared information is erased from every external provider's systems (TuJu, 2023b). This does not demonstrate that third parties retain information improperly; rather, it leaves users unable to verify the scope of the promised deletion.
+
+A potential conflict therefore exists between the operational benefits of exchanging information across services and users' expectations that personal information remains limited to necessary purposes. Importantly, the investigation establishes categories of declared recipients, not the identity or actual processing behaviour of every external organisation.
+
+### 2.5 Indirect Stakeholders: Non Users and the Wider Public
+
+TuJu also affects individuals who have never registered for or used the application. These include highway drivers, passengers and other road users whose vehicles or activities may appear in the CCTV imagery made accessible through its Traffic Cam feature.
+
+Unlike registered users, these individuals do not interact with TuJu's consent screens or account settings. Nevertheless, footage originally collected for highway monitoring becomes accessible to application users (Issue 1). Depending on camera positioning and image quality, this may expose identifiable vehicles or occupants to a wider audience. The investigation did not establish that particular individuals were identifiable, but the broader distribution of surveillance imagery creates a foreseeable privacy concern.
+
+This distinction is consistent with Nissenbaum's (2010) contextual integrity framework, which considers whether information flows are appropriate to their original context. Highway surveillance intended for traffic management and the distribution of camera imagery through a consumer application involve different audiences and expectations. Even when footage originates in a public environment, expanding access may alter the privacy implications for those recorded.
+
+The competing interests are particularly evident here. App users benefit from viewing traffic conditions, while non users may experience privacy risks without receiving a direct opportunity to influence how the footage is distributed. The wider public may also benefit indirectly from improved traffic awareness, but these collective advantages do not eliminate the need to consider individuals who have limited control over their exposure.
+
+### 2.6 Stakeholder Conflicts and Distribution of Responsibility
+
+Across the four issues, a recurring imbalance emerges between stakeholders who can influence TuJu's operation and those who experience its consequences. Operating organisations can potentially determine service priorities and data governance requirements, while developers implement and maintain technical mechanisms within their authority. Registered users exercise control mainly through the interfaces provided, whereas non users appearing in CCTV imagery have no equivalent opportunity.
+
+The conflicts are not identical. CCTV access creates a tension between collective traffic awareness and individual privacy (Issue 1). Consent and retention practices involve competing interests in service improvement, information processing and personal autonomy (Issues 2 and 3). Account deletion creates a further tension between maintaining organisational records and respecting users' decisions to discontinue participation (Issue 4).
+
+These relationships demonstrate why responsibility cannot be assessed solely by identifying who developed the application. Organisational authority, technical implementation and third-party processing may all contribute to an outcome, although their precise responsibilities cannot be established without further evidence. The stakeholder analysis therefore provides a foundation for examining how the Software Engineering Code of Ethics applies when public benefit, organisational priorities and individual rights come into conflict.
 
 ## 3. Analysis using the SE Code of Ethics
 
