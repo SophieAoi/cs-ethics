@@ -8,7 +8,7 @@
 | Xin Nie Yew | 20615031 |
 | Zhi Jian Tsen | 20703544 |
 | Shajalal Mosharof | 20573337 |
-| Raihan Harris Mohammad | 20590948 |
+| Raihan Haris Mohammad | 20590948 |
 
 ---
 
