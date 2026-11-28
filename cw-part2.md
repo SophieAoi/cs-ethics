@@ -21,6 +21,23 @@ TuJu matters beyond its size because it is a public-private system. It is run jo
 ## 2. Involved Stakeholders
 TuJu affects far more people than its registered users. Its stakeholders include the state bodies that promote it, operate it and receive its data, the private consortium that built it, its developers and technology partners, and people who never install it but appear in its camera feeds. Events since Part 1 have also changed who uses TuJu and why. On 20 October 2026 the Prime Minister urged Malaysians to switch from Waze to TuJu, citing data security and personal data protection, and civil servants were barred from using Waze (Bernama, 2026b). The relationship between state promotion and user autonomy is therefore central to this section. Table 3 summarises each stakeholder, and the subsections below explain the most significant effects. Our evidence describes observed behaviour and declared practice, not the operators' internal decisions.
 
+**Table 3. TuJu's stakeholders**
+
+| Stakeholder | Type | Issues | Effect | Evidence | Stated justification |
+|---|---|---|---|---|---|
+| Registered drivers | Direct | 2, 3 | Must accept bundled secondary uses; location kept with no stated period | Figs 4–7 | Service improvement and analytics (Privacy Policy) |
+| Social sign-in users | Direct (subgroup) | 4 | Deletion form asks for a password they never set | Fig 10 | None stated |
+| Non-Malaysian drivers | Direct (subgroup) | 3 | Email registration fixed to "MY" prefix | Fig 6 | None stated |
+| Civil servants | Direct (state-steered) | 2 | Waze banned under threat of disciplinary action; TuJu named as the alternative | Bernama (2026c, 2026d) | Data security against foreign misuse |
+| PM, NSC, Cabinet | Promoter | 2 | Pushed adoption at national scale | Bernama (2026b) | Data security and personal data protection |
+| LLM | Operator and data recipient | 1–4 | Owns the CCTV; may receive users' data; accountable for failures | Fig 4; Malay Mail (2026) | Highway safety; "not a navigation application like Waze" |
+| Prosignal Consortium | Operator (private) | 2, 3 | Possible commercial interest in advertising data | Fig 5 | Not publicly stated |
+| Developers | Workers | All | Built consent and deletion flows under time pressure | Figs 1, 4, 10; Bernama (2026e) | Recovery and improvement work |
+| Google; ad, analytics and payment partners | Business partners | 2, 4 | Receive data; deletion reach unclear | Fig 5; Chee (2026) | Service provision |
+| Road users on CCTV | **Indirect** | 1 | Shown publicly without consent | Figs 1–2 | Traffic awareness |
+| Potential misusers | **Indirect** | 1 | Could track vehicles; could be misled by stale feeds | Fig 1 | n/a |
+| PDP Commissioner | **Indirect** (regulator) | 2–4 | Limited reach over government data use (PDPA s.3) | PDPA | n/a |
+
 ### 2.1 Direct Users
 
 TuJu's direct users include daily commuters, occasional highway travellers and drivers accessing its navigation, traffic monitoring and emergency assistance features. Their primary interests are receiving reliable information, travelling safely and maintaining control over their personal data.
