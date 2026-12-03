@@ -93,17 +93,31 @@ The iOS location prompt allowed us to refuse access or grant it once (Figure 4).
 
 ### 3.3 Data minimisation and retention
 
-We reached the map using Apple’s Hide My Email without giving TuJu a phone number. Email registration required a full name and a number with a Malaysian prefix (Figure 3). TuJu’s own sign-in routes show that access to the map is possible with fewer details. The email form gives no reason for requiring more under clause 3.12. It also creates a barrier under clause 1.07 for a visitor who relies on email registration and uses a foreign number.
+We reached the map using Apple’s Hide My Email without giving TuJu a phone number. Email registration required a full name and a number with a Malaysian prefix (Figure 3). TuJu’s own sign-in routes show that access to the map is possible with fewer details. The form gives no reason for requiring more. That makes the email route harder to justify under clause 3.12. It also creates a barrier under clause 1.07 for a visitor who relies on email registration and uses a foreign number.
 
 TuJu’s location notice says it retains location data for analytics (Figure 4). Neither the notice nor the privacy policy gives a routine retention period. The policy’s assurance about anonymisation and aggregation covers information sent to mapping providers for navigation (TuJu, 2023a). A driver who taps “Allow Once” still has little basis for knowing how long TuJu will keep a journey for analysis. That weakens the case for authorisation under clause 3.13. Repeated journeys can reveal a home or workplace. The policy commits TuJu to safeguards against unauthorised access, consistent with clause 2.05. We could assess that commitment, but staff access records lay outside our walkthrough.
 
 ### 3.4 Account deletion
 
-TuJu makes “Delete account” visible, gives users 30 days to reconsidr and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy lists a web route and a support contact. We tested only the in-app route.
+TuJu makes “Delete account” visible, gives users 30 days to reconsider and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy lists a web route and a support contact. We tested only the in-app route.
 
 The recovery period gives TuJu a reason to retain a copy for 30 days. Any other use would need its own authorisation under clause 3.13. TuJu promises permanent deletion from its own system, leaving the fate of service-provider copies unclear (TuJu, 2023b).
 
 One question carries over to Section 4. Suppose traffic planners want identifiable journeys and a driver would decline if asked. Could counts by road segment answer the planners’ question? If identifiable records really would improve planning, clauses 1.02 and 3.12 give engineers reasons to consider both the benefit to other drivers and the privacy of this one. The Code gives no threshold for deciding when that extra benefit could justify proceeding without a separate opt-in.
+
+**Clause verdicts for the four issues reviewed**
+
+| Clause and duty | Verdict | Basis and scope |
+| --- | --- | --- |
+| 1.02 · Weigh interests against the public good | partly meets | Traffic analysis has a plausible public benefit. The tracking screen gives drivers no separate choice about secondary uses. |
+| 1.03 · Approve software on sound safety and privacy grounds | partly meets | The camera timestamp helps drivers judge freshness. A stale image without a warning and the password barrier weaken the case for approval. |
+| 1.04 · Disclose potential dangers to appropriate recipients | diverges | In user-facing disclosures, the feed gave no stale-image warning and the reviewed documents gave no notice of the privacy risk to motorists. Internal reporting remains unverified. |
+| 1.06 · Communicate fairly about software | diverges | The privacy-choices link takes users to account-deletion instructions. |
+| 1.07 · Consider barriers to access | partly meets | Apple sign-in offers a route without a phone number. Email registration can exclude drivers with foreign numbers. |
+| 2.05 · Protect confidential information obtained at work (policy commitment) | aligns | In its privacy policy, TuJu commits to safeguarding data against unauthorised access. Staff handling of individual journey records remains unverified. |
+| 3.10 · Test, debug and review adequately (observed feed behaviour) | partly meets | On the freshness check in Figure 6, the timestamp remained visible but a stale-image warning was absent. This verdict concerns the observed behaviour. Test coverage is unknown. |
+| 3.12 · Respect the privacy of everyone affected | partly meets | Hide My Email and the iOS location choices give users some control. The bundled tracking screen and password-only deletion form limit it. |
+| 3.13 · Use data only as properly authorised | partly meets | The notices explain navigation, analytics and the recovery period. They leave the scope of permission for retaining journey histories unclear. Actual downstream use remains unverified. |
 
 ## 4. Application of Ethical Theories
 ### Issue 1: Public CCTV Feed
