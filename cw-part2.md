@@ -77,29 +77,29 @@ Finally, the Personal Data Protection Commissioner is affected as the regulator.
 
 Those who decide how TuJu works gain its benefits: the state gains traffic data and support for its Waze policy, and Prosignal may gain advertising value. The costs fall on those with the least say: drivers without real choice, civil servants steered by their employer, and road users on camera. State promotion widens this gap by drawing more people into these practices. Because many of these decisions lie outside developers' control, Section 3 examines where the SE Code applies and where it cannot reach.
 
-## 3. Analysis using the SE Code of Ethics
+## 3. Analysis Using the SE Code of Ethics
 
 We applied the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS Joint Task Force, 1999) to four decisions that affect people using Malaysia’s highways. Our Part 1 walkthrough mainly covered TuJu version 1.5.5 on iOS. The verdicts below concern the screens we used and the policies we read. Some duties, including how engineers report risks or handle confidential records, are only partly visible from outside the project.
 
-### 3.1 Public CCTV feed
+### 3.1 Public CCTV Feed
 
 When we left one Traffic Cam feed and reopened it, the timestamp still read 26 October 2026, 05:42:57 (Figure 6). The timestamp lets a driver check the age of an image, but someone looking to see whether a queue has cleared could easily miss it. TuJu gave no warning that the picture might be stale. Under clause 1.03, an engineer approving the feed needs grounds for believing drivers can rely on it safely. Under clause 3.10, we would test what happens when a camera connection drops. On reopening the feed, could a driver tell that the last image was all TuJu had?
 
 A motorist caught on camera may never use the app, yet anyone viewing the feed can save the image. We could see vehicles. Whether a viewer could identify a particular driver remains uncertain. Under clause 1.04, an engineer who spots a readable plate should alert someone able to change the camera angle or mask the plate. The public documents we reviewed gave road users no indication of this risk. We could not verify what engineers reported to the operator.
 
-### 3.2 Consent and secondary data uses
+### 3.2 Consent and Secondary Data Uses
 
 After Apple sign-in, TuJu listed fifteen data categories and said information might be shared with a Malaysian government body for road-user analysis. The screen offered one button, “Continue” (Figure 1). The App Store label declared identity-linked uses including advertising (Figure 2). Its link for managing privacy choices opened the deletion policy. A driver following that link to switch off advertising would learn how to close the account instead. That mismatch is the clearest departure from clause 1.06 on fair communication.
 
 The iOS location prompt allowed us to refuse access or grant it once (Figure 4). Neither answer lets a driver say, “Use my location for directions, but leave it out of advertising.” That missing choice matters under clauses 1.03 and 3.12. Clause 1.02 also asks engineers to weigh the public benefit. Knowing where queues form could help other road users, but that benefit gives little reason to link advertising to a driver’s identity. The store label records the operator’s declaration. Our walkthrough did not establish which transfers took place.
 
-### 3.3 Data minimisation and retention
+### 3.3 Data Minimisation and Retention
 
 We reached the map using Apple’s Hide My Email without giving TuJu a phone number. Email registration required a full name and a number with a Malaysian prefix (Figure 3). TuJu’s own sign-in routes show that access to the map is possible with fewer details. The form gives no reason for requiring more. That makes the email route harder to justify under clause 3.12. It also creates a barrier under clause 1.07 for a visitor who relies on email registration and uses a foreign number.
 
 TuJu’s location notice says it retains location data for analytics (Figure 4). Neither the notice nor the privacy policy gives a routine retention period. The policy’s assurance about anonymisation and aggregation covers information sent to mapping providers for navigation (TuJu, 2023a). A driver who taps “Allow Once” still has little basis for knowing how long TuJu will keep a journey for analysis. That weakens the case for authorisation under clause 3.13. Repeated journeys can reveal a home or workplace. The policy commits TuJu to safeguards against unauthorised access, consistent with clause 2.05. We could assess that commitment, but staff access records lay outside our walkthrough.
 
-### 3.4 Account deletion
+### 3.4 Account Deletion
 
 TuJu makes “Delete account” visible, gives users 30 days to reconsider and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy lists a web route and a support contact. We tested only the in-app route.
 
@@ -122,8 +122,10 @@ One question carries over to Section 4. Suppose traffic planners want identifiab
 | 3.13 · Use data only as properly authorised | partly meets | The notices explain navigation, analytics and the recovery period. They leave the scope of permission for retaining journey histories unclear. Actual downstream use remains unverified. |
 
 ## 4. Application of Ethical Theories
-### Issue 1: Public CCTV Feed
-SE Clauses: 1.03, 1.04, 3.10
+
+### 4.1 Public CCTV Feed
+
+*SE Code clauses: 1.03, 1.04, 3.10*
 
 The identified SE Code clauses outline the software engineer’s duties regarding safety and testing. However, the Code does not mention the boundary between public surveillance (highway monitoring) and individual privacy rights in public space, nor does it determine when live feeds become intrusive surveillance.
 
@@ -131,8 +133,9 @@ Utilitarianism (Mill, 1863) weighs the collective benefits of real-time traffic 
 
 Both theories support blurring the feed, although for different reasons: utilitarianism uses blurring to shift the balance of benefit towards public safety, while Kantian deontology uses it to protect individual autonomy.
 
-### Issue 2: Informed Consent and Meaningful Choice over Secondary Data Uses
-SE Clauses: 1.02, 1.03, 1.06, 3.12
+### 4.2 Consent and Secondary Data Uses
+
+*SE Code clauses: 1.02, 1.03, 1.06, 3.12*
 
 Clause 1.02 (serving the public good through government traffic analysis) and clause 3.12 (respecting user privacy through consent) conflict with each other. The two clauses pull in opposite directions, yet the Code provides no way of deciding which takes priority, especially when secondary sharing is set by the operators.
 
@@ -140,8 +143,9 @@ Kantian deontology (Kant, 1785/1998) holds that valid consent requires a rationa
 
 Both theories reject TuJu’s bundled consent. For Kant, forced agreement ignores users’ rational agency and freedom; for utilitarianism, commercial tracking creates unequal harms that outweigh the benefits to users.
 
-### Issue 3: Data Minimisation and Retention
-SE Clauses: 1.07, 2.05, 3.12, 3.13
+### 4.3 Data Minimisation and Retention
+
+*SE Code clauses: 1.07, 2.05, 3.12, 3.13*
 
 Although the SE Code clearly outlines software engineers’ duties on data handling, minimisation, confidentiality, lawful authorisation and non-discrimination, it lacks a mechanism to weigh business utility against low-probability but high-risk incidents such as large-scale data breaches.
 
@@ -149,8 +153,9 @@ Utilitarianism (Mill, 1863) supports strict data minimisation: collecting and re
 
 Both theories condemn indefinite data retention and open-ended phrasing: utilitarianism because excess data magnifies breach harm without proportional social gain, and Kant because vague terms deprive users of the transparency needed for autonomous consent.
 
-### Issue 4: User Control and the Right to Deletion
-SE Clauses: 1.03, 2.05, 3.12, 3.13
+### 4.4 Account Deletion
+
+*SE Code clauses: 1.03, 2.05, 3.12, 3.13*
 
 The SE Code is silent on the right to deletion. Account deletion and retention are managed by the operator rather than the developer, which leaves developers without ethical guidance when deletion workflows create unnecessary barriers for users.
 
@@ -158,16 +163,18 @@ Kantian deontology (Kant, 1785/1998) requires respect for users’ autonomy over
 
 The two theories partly diverge: utilitarianism accepts the 30-day delay to prevent accidental data loss but opposes indefinite retention of navigation routes, whereas Kantian deontology prefers immediate, barrier-free erasure to honour user autonomy.
 
-### Section 3 Dilemma: Identifiable journey tracking versus road-segmented count
-SE Clauses: 1.02 3.12
+### 4.5 The Section 3.4 Dilemma: Identifiable Journeys versus Road-Segment Counts
 
-The SE clauses provide no threshold to justify the action of identifiable tracking. However, a road-segmented count can be replaced for achieving data minimisation.
+*SE Code clauses: 1.02, 3.12*
 
-As we discuss in above issues, Kantian deontology (Kant, 1785/1998) supports user consent, data minimisation and full user autonomy. Kant forbids treating drivers merely as an instrument for better route planning. Collecting full journey records without a separate opt-in violates user autonomy, especially if road-segmented count can be replaced without exposing personal movements. Utilitarianism (Mill, 1863), by contrast, evaluates the action by weighing route planning improvements against individual privacy harms. While identifiable route data might optimise planning, retaining identifiable journeys exposed users to surveillance and breach risk that overweigh marginal gains over anonymous road-segmented count.
+The Code gives no threshold for deciding when the benefit of identifiable journeys would justify using them without a separate opt-in, although road-segment counts could meet planners' needs with far less data. The dilemma is not hypothetical: TuJu's consent screen already states that data may be shared with a government body for road-user analysis (Figure 1).
 
-Both theories partly diverge at the point, Kantian deontology rejects non-consensual tracking regardless of planning efficiency, whereas Utilitarianism permits identifiable routes tracking if the social benefits demonstrated outweigh the privacy risks. Ultimately, both theories converge on using anonymised segmented counts over identifiable journey tracking without explicit opt-in.
+As discussed above, Kantian deontology (Kant, 1785/1998) requires genuine consent, data minimisation and respect for user autonomy. Kant forbids treating drivers merely as instruments for better route planning. Collecting identifiable journey records without a separate opt-in violates that autonomy, especially when road-segment counts could serve the same purpose without exposing personal movements. Utilitarianism (Mill, 1863), by contrast, weighs route-planning improvements against individual privacy harms. While identifiable route data might improve planning, retaining identifiable journeys exposes users to surveillance and breach risks that outweigh its marginal gains over anonymous road-segment counts.
 
-### Summary
+The two theories partly diverge here: Kantian deontology rejects non-consensual tracking regardless of planning efficiency, whereas utilitarianism would permit identifiable route tracking if its social benefits were shown to outweigh the privacy risks. Ultimately, both converge on anonymised road-segment counts rather than identifiable journey tracking without an explicit opt-in. Together they supply what the Code lacks: utilitarianism provides a threshold, since the benefit must outweigh the harm, while Kantian deontology sets a limit that no benefit can cross without the driver's consent.
+
+### 4.6 Summary
+
 The SE Code describes software engineers’ ethical duties, and applying utilitarianism and Kantian deontology helps to cover the gaps it leaves. Where the Code lacks a framework for prioritising duties or weighing privacy against benefits, the ethical theories provide one. In the end, both theories support stricter privacy safeguards, although they are driven by different principles. Utilitarianism evaluates TuJu’s practices by weighing collective benefits against individual harms. It condemns bundled commercial tracking, indefinite data retention, identifiable journey tracking and unblurred CCTV feeds, because the risks of data breaches and profiling outweigh their marginal utility. However, it accepts the 30-day soft-deletion window because it protects against accidental account deletion. Kantian deontology, by contrast, frames its analysis around human dignity and rational autonomy. Kant therefore rejects forced consent, vague privacy terms and barriers to data deletion, which treat users merely as data sources. In short, the two theories show that TuJu’s design requires transparent, unbundled user control, technical anonymisation and data minimisation.
 
 ## 5. Critical Reflection
@@ -182,21 +189,24 @@ Although major decisions about TuJu's data sharing are made by LLM and Prosignal
 
 Finally, our conclusions are limited by our evidence. We observed what TuJu shows users, not how their data is handled on its servers, so we could not reliably weigh the likelihood and severity of harms. As anticipated in Part 1, we therefore relied on Kantian deontology to set boundaries based on individuals' rights, rather than on consequences we could not verify.
 
-
 ## 6. Recommendations for Improving Ethical Standing
 
 Our recommendations follow from the concerns identified above and the theories we applied to them. We distinguish technical changes TuJu's engineers can make from policy decisions that require LLM and Prosignal. Table 3 summarises them.
 
-**Issue 1: Public CCTV feed.** <br>
+### 6.1 Public CCTV Feed
+
 TuJu's engineers should automatically blur number plates and faces before images are displayed, and show a warning when a feed stops updating rather than relying on drivers to check the timestamp (clauses 1.03, 3.10). The operators should state the feature's privacy risks in the Privacy Policy (clause 1.04). As Section 4 shows, both theories support blurring: it preserves the utilitarian benefit of letting drivers assess incidents while respecting the dignity of road users that Kantian deontology protects (Woods, 2017; Golann et al., 2026).
 
-**Issue 2: Consent and secondary data uses.** <br>
+### 6.2 Consent and Secondary Data Uses
+
 LLM and Prosignal should offer separate consent for advertising, analytics and government data sharing, so users can decline each without losing navigation. Engineers should present the Privacy Policy and Terms before registration (clause 3.12) and make the App Store's "manage your privacy choices" link open real settings rather than the Deletion Policy (clause 1.06). For traffic planning, TuJu should share aggregated road-segment counts instead of identifiable journeys (clause 1.02). Kantian deontology supports users' right to refuse optional data uses, and utilitarianism finds little benefit for users when identity-linked advertising mainly serves operators and advertisers.
 
-**Issue 3: Data minimisation and retention.** <br>
+### 6.3 Data Minimisation and Retention
+
 Since Apple sign-in reaches the map without a phone number, email registration should make name and phone number optional and accept international numbers (clauses 3.12, 1.07). The operators should limit and state how long location and journey data are kept, in line with the PDPA's Retention Principle (Malaysia, 2010, s.10), and explain how analytics data is anonymised (clauses 2.05, 3.13). Rule utilitarianism supports collecting less, since less stored data means less harm from a breach, while Kantian deontology limits data use to purposes users understand and have agreed to.
 
-**Issue 4: Account deletion.** <br>
+### 6.4 Account Deletion
+
 Engineers should let users who joined through Google or Apple confirm deletion through that provider or a one-time email code, rather than a password they never created (clauses 1.03, 3.12). The 30-day soft deletion period can remain, since the Deletion Policy uses it to let users recover their accounts (TuJu, 2023b), but TuJu should explain this and not use the data for any other purpose during that time (clause 3.13). Users should also be able to erase the navigation routes the Privacy Policy lists as collected (TuJu, 2023a), and the operators should state whether service providers' copies are deleted (clause 2.05). This balances the utilitarian case for a recovery window with the Kantian requirement that users keep meaningful control over their data.
 
 **Table 3. Summary of recommendations**
