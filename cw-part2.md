@@ -1,3 +1,5 @@
+<div align="center">
+
 # TuJu Ethical Review – Part 2
 
 **COMP3041 Professional Ethics – Group O**
@@ -9,6 +11,8 @@
 | Zhi Jian Tsen | 20703544 |
 | Shajalal Mosharof | 20573337 |
 | Raihan Haris Mohammad | 20590948 |
+
+</div>
 
 ---
 
@@ -49,6 +53,8 @@
 TuJu is a highway navigation app launched in November 2025 by the Malaysian Highway Authority (Lembaga Lebuhraya Malaysia, LLM) with Prosignal Consortium Sdn Bhd (Carz Automedia, 2025). It combines navigation built on Google mapping data with live toll and traffic information, images from LLM's 33 highway CCTV cameras and an SOS assistance screen (Carz Automedia, 2025; Bernama, 2026a). Its Privacy Policy also describes e-wallet toll payments (TuJu, 2023a). The app is free on both the App Store and Google Play, and serves Malaysian highways only. TuJu's intended audience is anyone who drives on Malaysia's highways, from daily commuters to people travelling home for festivals. The government has actively promoted it to this audience: during Aidilfitri 2026, a deputy minister urged highway users to use TuJu to avoid congestion (Bernama, 2026a). Its users therefore include many people who would not normally seek out a new app, and who may trust it because it carries official backing. In October 2026 that backing became national: the Prime Minister urged all Malaysians to switch from Waze to TuJu, and the app passed 700,000 downloads (Bernama, 2026b; The Sun, 2026).
 
 TuJu matters beyond its size because it is a public-private system. It is run jointly by a government agency and a private consortium (TuJu, 2026), and it turns public infrastructure, such as highway cameras, into features of a consumer app. It also collects the same kinds of data as commercial apps, including precise location, identity-linked details and data used for advertising and analytics. This makes it a useful case for asking who is responsible when a state-endorsed app handles personal data, and what software engineers owe users when key decisions are made by their employers and public authorities. In Part 1, we identified four ethical issues: the public CCTV feed, bundled consent for secondary data uses, data minimisation and retention, and barriers to account deletion. This report builds on those findings. We first identify the stakeholders affected by each issue, including road users who never use the app. We then assess where TuJu aligns with, partly meets or diverges from specific clauses of the SE Code of Ethics, and explain where the Code cannot resolve a dilemma. We apply utilitarianism and Kantian deontology to that dilemma and compare their conclusions. Finally, we reflect on where the two approaches conflict and make recommendations grounded in that analysis.
+
+[↑ Back to contents](#contents)
 
 ## 2. Involved Stakeholders
 
@@ -109,9 +115,14 @@ Finally, the Personal Data Protection Commissioner is affected as the regulator.
 
 Those who decide how TuJu works gain its benefits: the state gains traffic data and support for its Waze policy, and Prosignal may gain advertising value. The costs fall on those with the least say: drivers without real choice, civil servants steered by their employer, and road users on camera. State promotion widens this gap by drawing more people into these practices. Because many of these decisions lie outside developers' control, Section 3 examines where the SE Code applies and where it cannot reach.
 
+[↑ Back to contents](#contents)
+
 ## 3. Analysis Using the SE Code of Ethics
 
-We applied the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS Joint Task Force, 1999) to four decisions that affect people using Malaysia’s highways. Our Part 1 walkthrough covered TuJu version 1.5.5 on iOS, and on 8 December 2026 we repeated the key steps on TuJu version 2.0.4 for Android. We did not analyse app store reviews, as the October 2026 events provided more significant new evidence. The verdicts below concern the screens we used and the policies we read. Some duties, including how engineers report risks or handle confidential records, are only partly visible from outside the project.
+We applied the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS Joint Task Force, 1999) to four decisions that affect people using Malaysia’s highways. Our Part 1 walkthrough covered TuJu version 1.5.5 on iOS, and on 8 December 2026 we repeated the key steps on TuJu version 2.0.4 for Android. We did not analyse app store reviews, as the October 2026 events provided more significant new evidence.
+
+> [!NOTE]
+> **Scope of the evidence.** The verdicts below concern the screens we used and the policies we read. Some duties, including how engineers report risks or handle confidential records, are only partly visible from outside the project.
 
 ### 3.1 Public CCTV Feed
 
@@ -145,11 +156,33 @@ TuJu’s location notice says it retains location data for analytics (Figure 4).
 
 ### 3.4 Account Deletion
 
-TuJu makes “Delete account” visible, gives users 30 days to reconsider and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy also lists a web route and a support contact, which we did not test. Android adds a route: a Google user is emailed a link to set a password, then returns to finish (Figure 12). We completed deletion this way, and the final screen stated the recovery deadline clearly (Figure 13). However, the link arrived as an automated “Forgot Password” email saying TuJu had received a request to reset the password, with no mention of deletion (Figure 14). Under clause 1.06, a user could mistake it for an unrequested reset and ignore it.
+TuJu makes “Delete account” visible, gives users 30 days to reconsider and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy also lists a web route and a support contact, which we did not test. Android adds a route: a Google user is emailed a link to set a password, then returns to finish (Figure 12). We completed deletion this way, and the final screen stated the recovery deadline clearly (Figure 13). However, the link arrived as an automated “Forgot Password” email saying TuJu had received a request to reset the password, with no mention of deletion (Figure 14). Under clause 1.06, a user could mistake it for an unrequested reset and ignore it. Figure 15 compares the two routes.
 
 | <img src="images/fig10.png" alt="Figure 5: iOS deletion form asking for a password after Google sign-in" width="200"> | <img src="images/android-delete-confirm.png" alt="Figure 12: Android deletion screen asking Google sign-in users to set a password by email first" width="200"> | <img src="images/android-reset-email.png" alt="Figure 14: The Android deletion link, sent as an automated “Forgot Password” email" width="200"> |
 | :---: | :---: | :---: |
 | *Figure 5: iOS deletion form asking for a password after Google sign-in* | *Figure 12: Android deletion screen asking Google sign-in users to set a password by email first* | *Figure 14: The Android deletion link, sent as an automated “Forgot Password” email* |
+
+```mermaid
+flowchart LR
+    subgraph IOS["iOS 1.5.5"]
+        direction TB
+        A1["Delete account"] --> A2["Asked to confirm a TuJu password"]
+        A2 --> A3["No password set, no Google option:<br>cannot finish in the app"]
+    end
+    subgraph AND["Android 2.0.4"]
+        direction TB
+        B1["Delete account"] --> B2["Asked to set a password first"]
+        B2 --> B3["“Forgot Password” email<br>with no mention of deletion"]
+        B3 --> B4["Set password and return to app"]
+        B4 --> B5["Account deleted<br>(30-day recovery)"]
+    end
+    classDef warn fill:#fde2e1,stroke:#d1242f,color:#000
+    classDef ok fill:#dafbe1,stroke:#1a7f37,color:#000
+    class A3,B3 warn
+    class B5 ok
+```
+
+<div align="center"><em>Figure 15: Account deletion routes for Google sign-in users on iOS and Android</em></div>
 
 The recovery period gives TuJu a reason to retain a copy for 30 days. Any other use would need its own authorisation under clause 3.13. TuJu promises permanent deletion from its own system, leaving the fate of service-provider copies unclear (TuJu, 2023b).
 
@@ -159,15 +192,17 @@ One question carries over to Section 4. Suppose traffic planners want identifiab
 
 | Clause and duty | Verdict | Basis and scope |
 | --- | --- | --- |
-| 1.02 · Weigh interests against the public good | partly meets | Traffic analysis has a plausible public benefit. The tracking screen gives drivers no separate choice about secondary uses. |
-| 1.03 · Approve software on sound safety and privacy grounds | partly meets | The camera timestamp helps drivers judge freshness. A stale image without a warning and the password barrier weaken the case for approval. Android's email route removes the barrier but adds steps. |
-| 1.04 · Disclose potential dangers to appropriate recipients | diverges | In user-facing disclosures, the feed gave no stale-image warning and the reviewed documents gave no notice of the privacy risk to motorists. Internal reporting remains unverified. |
-| 1.06 · Communicate fairly about software | diverges | The privacy-choices link takes users to account-deletion instructions, and Android's deletion route arrives disguised as a “Forgot Password” email. |
-| 1.07 · Consider barriers to access | partly meets | Apple sign-in offers a route without a phone number. Email registration can exclude drivers with foreign numbers. |
-| 2.05 · Protect confidential information obtained at work (policy commitment) | aligns | In its privacy policy, TuJu commits to safeguarding data against unauthorised access. Staff handling of individual journey records remains unverified. |
-| 3.10 · Test, debug and review adequately (observed feed behaviour) | partly meets | On the freshness check in Figure 6, the timestamp remained visible but a stale-image warning was absent. This verdict concerns the observed behaviour. Test coverage is unknown. |
-| 3.12 · Respect the privacy of everyone affected | partly meets | Hide My Email and the iOS location choices give users some control. The bundled tracking screen and the password requirement for deletion, a barrier on iOS and an extra step on Android, limit it. |
-| 3.13 · Use data only as properly authorised | partly meets | The notices explain navigation, analytics and the recovery period. They leave the scope of permission for retaining journey histories unclear. Actual downstream use remains unverified. |
+| 1.02 · Weigh interests against the public good | 🟡 **Partly meets** | Traffic analysis has a plausible public benefit. The tracking screen gives drivers no separate choice about secondary uses. |
+| 1.03 · Approve software on sound safety and privacy grounds | 🟡 **Partly meets** | The camera timestamp helps drivers judge freshness. A stale image without a warning and the password barrier weaken the case for approval. Android's email route removes the barrier but adds steps. |
+| 1.04 · Disclose potential dangers to appropriate recipients | 🔴 **Diverges** | In user-facing disclosures, the feed gave no stale-image warning and the reviewed documents gave no notice of the privacy risk to motorists. Internal reporting remains unverified. |
+| 1.06 · Communicate fairly about software | 🔴 **Diverges** | The privacy-choices link takes users to account-deletion instructions, and Android's deletion route arrives disguised as a “Forgot Password” email. |
+| 1.07 · Consider barriers to access | 🟡 **Partly meets** | Apple sign-in offers a route without a phone number. Email registration can exclude drivers with foreign numbers. |
+| 2.05 · Protect confidential information obtained at work (policy commitment) | 🟢 **Aligns** | In its privacy policy, TuJu commits to safeguarding data against unauthorised access. Staff handling of individual journey records remains unverified. |
+| 3.10 · Test, debug and review adequately (observed feed behaviour) | 🟡 **Partly meets** | On the freshness check in Figure 6, the timestamp remained visible but a stale-image warning was absent. This verdict concerns the observed behaviour. Test coverage is unknown. |
+| 3.12 · Respect the privacy of everyone affected | 🟡 **Partly meets** | Hide My Email and the iOS location choices give users some control. The bundled tracking screen and the password requirement for deletion, a barrier on iOS and an extra step on Android, limit it. |
+| 3.13 · Use data only as properly authorised | 🟡 **Partly meets** | The notices explain navigation, analytics and the recovery period. They leave the scope of permission for retaining journey histories unclear. Actual downstream use remains unverified. |
+
+[↑ Back to contents](#contents)
 
 ## 4. Application of Ethical Theories
 
@@ -219,11 +254,16 @@ The Code gives no threshold for deciding when the benefit of identifiable journe
 
 As discussed above, Kantian deontology (Kant, 1785/1998) requires genuine consent, data minimisation and respect for user autonomy. Kant forbids treating drivers merely as instruments for better route planning. Collecting identifiable journey records without a separate opt-in violates that autonomy, especially when road-segment counts could serve the same purpose without exposing personal movements. Utilitarianism (Mill, 1863), by contrast, weighs route-planning improvements against individual privacy harms. While identifiable route data might improve planning, retaining identifiable journeys exposes users to surveillance and breach risks that outweigh its marginal gains over anonymous road-segment counts.
 
-The two theories partly diverge here: Kantian deontology rejects non-consensual tracking regardless of planning efficiency, whereas utilitarianism would permit identifiable route tracking if its social benefits were shown to outweigh the privacy risks. Ultimately, both converge on anonymised road-segment counts rather than identifiable journey tracking without an explicit opt-in. Together they supply what the Code lacks: utilitarianism provides a threshold, since the benefit must outweigh the harm, while Kantian deontology sets a limit that no benefit can cross without the driver's consent.
+The two theories partly diverge here: Kantian deontology rejects non-consensual tracking regardless of planning efficiency, whereas utilitarianism would permit identifiable route tracking if its social benefits were shown to outweigh the privacy risks. Ultimately, both converge on anonymised road-segment counts rather than identifiable journey tracking without an explicit opt-in.
+
+> [!IMPORTANT]
+> **Key insight.** Together the two theories supply what the Code lacks: utilitarianism provides a threshold, since the benefit must outweigh the harm, while Kantian deontology sets a limit that no benefit can cross without the driver's consent.
 
 ### 4.6 Summary
 
 The SE Code describes software engineers’ ethical duties, and applying utilitarianism and Kantian deontology helps to cover the gaps it leaves. Where the Code lacks a framework for prioritising duties or weighing privacy against benefits, the ethical theories provide one. In the end, both theories support stricter privacy safeguards, although they are driven by different principles. Utilitarianism evaluates TuJu’s practices by weighing collective benefits against individual harms. It condemns bundled commercial tracking, indefinite data retention, identifiable journey tracking and unblurred CCTV feeds, because the risks of data breaches and profiling outweigh their marginal utility. However, it accepts the 30-day soft-deletion window because it protects against accidental account deletion. Kantian deontology, by contrast, frames its analysis around human dignity and rational autonomy. Kant therefore rejects forced consent, vague privacy terms and barriers to data deletion, which treat users merely as data sources. In short, the two theories show that TuJu’s design requires transparent, unbundled user control, technical anonymisation and data minimisation.
+
+[↑ Back to contents](#contents)
 
 ## 5. Critical Reflection
 
@@ -236,6 +276,8 @@ At first, we thought we must choose between the benefits of the CCTV feed and ro
 Although major decisions about TuJu's data sharing are made by LLM and Prosignal (TuJu, 2026), engineers still carry ethical responsibility. Birsch's (2004) criteria refined our Part 1 view that engineers share responsibility for what they build: developers bear less responsibility for data-sharing decisions made above them, but clear responsibility for the password-only deletion form, which basic testing would reveal. Because TuJu's public-private ownership blurs accountability, engineers cannot assume someone else will act. They should recommend privacy-protecting designs and disclose risks under clause 1.04, even without the final say.
 
 Finally, our conclusions are limited by our evidence. We observed what TuJu shows users, not how their data is handled on its servers, so we could not reliably weigh the likelihood and severity of harms. As anticipated in Part 1, we therefore relied on Kantian deontology to set boundaries based on individuals' rights, rather than on consequences we could not verify.
+
+[↑ Back to contents](#contents)
 
 ## 6. Recommendations for Improving Ethical Standing
 
@@ -265,6 +307,8 @@ Engineers should let users who joined through Google or Apple confirm deletion t
 | 2. Consent | • Separate opt-ins with a Decline option<br>• Show policies before sign-up<br>• Fix privacy-choices link<br>• Share road-segment counts | Operators decide; engineers build | Both theories agree |
 | 3. Minimisation | • Optional name and phone<br>• Accept foreign numbers<br>• Publish retention periods<br>• Explain anonymisation | Engineers; operators | Both theories agree |
 | 4. Deletion | • Provider or email verification<br>• State purpose of 30-day period<br>• Let users erase stored routes<br>• Confirm third-party deletion | Engineers; operators | Partial conflict, balanced |
+
+[↑ Back to contents](#contents)
 
 ## References
 
@@ -318,10 +362,11 @@ Woods, L. (2017) 'Automated number plate recognition: Data retention and the pro
 
 </div>
 
+[↑ Back to contents](#contents)
+
 ## Appendix A: Screenshot Evidence
 
-This appendix contains the figures not shown in Section 3. Figures 1–7 were taken on TuJu version 1.5.5 for iOS in October 2026, and Figures 8–14 on TuJu version 2.0.4 for Android on 8 December 2026. Personal details are redacted.
-
+Click any figure to view it full size. This appendix contains the figures not shown in Section 3. Figures 1–7 were taken on TuJu version 1.5.5 for iOS in October 2026, and Figures 8–14 on TuJu version 2.0.4 for Android on 8 December 2026. Personal details are redacted.
 
 <img src="images/fig5.png" alt="Figure 2: iOS App Store privacy label declaring data used for advertising, analytics and personalisation, linked to identity" width="250">
 
@@ -342,3 +387,5 @@ This appendix contains the figures not shown in Section 3. Figures 1–7 were ta
 <img src="images/android-deleted.png" alt="Figure 13: Android confirmation stating the 30-day recovery deadline" width="250">
 
 *Figure 13: Android confirmation stating the 30-day recovery deadline*
+
+[↑ Back to contents](#contents)
