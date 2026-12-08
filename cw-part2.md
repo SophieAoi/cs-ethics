@@ -12,6 +12,38 @@
 
 ---
 
+## Contents
+
+- [1. Introduction](#1-introduction)
+- [2. Involved Stakeholders](#2-involved-stakeholders)
+  - [2.1 Registered Drivers](#21-registered-drivers)
+  - [2.2 Civil Servants](#22-civil-servants)
+  - [2.3 The State: Promoter, Operator and Data Recipient](#23-the-state-promoter-operator-and-data-recipient)
+  - [2.4 Prosignal Consortium and Developers](#24-prosignal-consortium-and-developers)
+  - [2.5 Business Partners and Third Parties](#25-business-partners-and-third-parties)
+  - [2.6 Indirect Stakeholders](#26-indirect-stakeholders)
+  - [2.7 Stakeholder Conflicts](#27-stakeholder-conflicts)
+- [3. Analysis Using the SE Code of Ethics](#3-analysis-using-the-se-code-of-ethics)
+  - [3.1 Public CCTV Feed](#31-public-cctv-feed)
+  - [3.2 Consent and Secondary Data Uses](#32-consent-and-secondary-data-uses)
+  - [3.3 Data Minimisation and Retention](#33-data-minimisation-and-retention)
+  - [3.4 Account Deletion](#34-account-deletion)
+- [4. Application of Ethical Theories](#4-application-of-ethical-theories)
+  - [4.1 Public CCTV Feed](#41-public-cctv-feed)
+  - [4.2 Consent and Secondary Data Uses](#42-consent-and-secondary-data-uses)
+  - [4.3 Data Minimisation and Retention](#43-data-minimisation-and-retention)
+  - [4.4 Account Deletion](#44-account-deletion)
+  - [4.5 The Section 3.4 Dilemma: Identifiable Journeys versus Road-Segment Counts](#45-the-section-34-dilemma-identifiable-journeys-versus-road-segment-counts)
+  - [4.6 Summary](#46-summary)
+- [5. Critical Reflection](#5-critical-reflection)
+- [6. Recommendations for Improving Ethical Standing](#6-recommendations-for-improving-ethical-standing)
+  - [6.1 Public CCTV Feed](#61-public-cctv-feed)
+  - [6.2 Consent and Secondary Data Uses](#62-consent-and-secondary-data-uses)
+  - [6.3 Data Minimisation and Retention](#63-data-minimisation-and-retention)
+  - [6.4 Account Deletion](#64-account-deletion)
+- [References](#references)
+- [Appendix A: Screenshot Evidence](#appendix-a-screenshot-evidence)
+
 ## 1. Introduction
 
 TuJu is a highway navigation app launched in November 2025 by the Malaysian Highway Authority (Lembaga Lebuhraya Malaysia, LLM) with Prosignal Consortium Sdn Bhd (Carz Automedia, 2025). It combines navigation built on Google mapping data with live toll and traffic information, images from LLM's 33 highway CCTV cameras and an SOS assistance screen (Carz Automedia, 2025; Bernama, 2026a). Its Privacy Policy also describes e-wallet toll payments (TuJu, 2023a). The app is free on both the App Store and Google Play, and serves Malaysian highways only. TuJu's intended audience is anyone who drives on Malaysia's highways, from daily commuters to people travelling home for festivals. The government has actively promoted it to this audience: during Aidilfitri 2026, a deputy minister urged highway users to use TuJu to avoid congestion (Bernama, 2026a). Its users therefore include many people who would not normally seek out a new app, and who may trust it because it carries official backing. In October 2026 that backing became national: the Prime Minister urged all Malaysians to switch from Waze to TuJu, and the app passed 700,000 downloads (Bernama, 2026b; The Sun, 2026).
