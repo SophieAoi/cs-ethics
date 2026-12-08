@@ -252,7 +252,7 @@ The two theories partly diverge: utilitarianism accepts the 30-day delay to prev
 
 The Code gives no threshold for deciding when the benefit of identifiable journeys would justify using them without a separate opt-in, although road-segment counts could meet planners' needs with far less data. The dilemma is not hypothetical: TuJu's consent screen already states that data may be shared with a government body for road-user analysis (Figure 1).
 
-As discussed above, Kantian deontology (Kant, 1785/1998) requires genuine consent, data minimisation and respect for user autonomy. Kant forbids treating drivers merely as instruments for better route planning. Collecting identifiable journey records without a separate opt-in violates that autonomy, especially when road-segment counts could serve the same purpose without exposing personal movements. Utilitarianism (Mill, 1863), by contrast, weighs route-planning improvements against individual privacy harms. While identifiable route data might improve planning, retaining identifiable journeys exposes users to surveillance and breach risks that outweigh its marginal gains over anonymous road-segment counts.
+Kantian deontology (Kant, 1785/1998) requires genuine consent, data minimisation and respect for user autonomy. Kant forbids treating drivers merely as instruments for better route planning. Collecting identifiable journey records without a separate opt-in violates that autonomy, especially when road-segment counts could serve the same purpose without exposing personal movements. Utilitarianism (Mill, 1863), by contrast, weighs route-planning improvements against individual privacy harms. While identifiable route data might improve planning, retaining identifiable journeys exposes users to surveillance and breach risks that outweigh its marginal gains over anonymous road-segment counts.
 
 The two theories partly diverge here: Kantian deontology rejects non-consensual tracking regardless of planning efficiency, whereas utilitarianism would permit identifiable route tracking if its social benefits were shown to outweigh the privacy risks. Ultimately, both converge on anonymised road-segment counts rather than identifiable journey tracking without an explicit opt-in.
 
@@ -261,7 +261,7 @@ The two theories partly diverge here: Kantian deontology rejects non-consensual 
 
 ### 4.6 Summary
 
-The SE Code describes software engineers’ ethical duties, and applying utilitarianism and Kantian deontology helps to cover the gaps it leaves. Where the Code lacks a framework for prioritising duties or weighing privacy against benefits, the ethical theories provide one. In the end, both theories support stricter privacy safeguards, although they are driven by different principles. Utilitarianism evaluates TuJu’s practices by weighing collective benefits against individual harms. It condemns bundled commercial tracking, indefinite data retention, identifiable journey tracking and unblurred CCTV feeds, because the risks of data breaches and profiling outweigh their marginal utility. However, it accepts the 30-day soft-deletion window because it protects against accidental account deletion. Kantian deontology, by contrast, frames its analysis around human dignity and rational autonomy. Kant therefore rejects forced consent, vague privacy terms and barriers to data deletion, which treat users merely as data sources. In short, the two theories show that TuJu’s design requires transparent, unbundled user control, technical anonymisation and data minimisation.
+The SE Code describes engineers’ duties but not how to prioritise them or weigh privacy against benefits, and the two theories fill that gap. Utilitarianism weighs collective benefits against individual harms. It condemns bundled commercial tracking, indefinite retention, identifiable journey tracking and unblurred CCTV feeds, because the risks of breaches and profiling outweigh their marginal utility, but accepts the 30-day soft deletion as a safeguard against accidental loss. Kantian deontology rejects forced consent, vague privacy terms and barriers to deletion, which treat users merely as data sources. Both therefore require unbundled user control, anonymisation and data minimisation.
 
 [↑ Back to contents](#contents)
 
@@ -275,13 +275,13 @@ At first, we thought we must choose between the benefits of the CCTV feed and ro
 
 Although major decisions about TuJu's data sharing are made by LLM and Prosignal (TuJu, 2026), engineers still carry ethical responsibility. Birsch's (2004) criteria refined our Part 1 view that engineers share responsibility for what they build: developers bear less responsibility for data-sharing decisions made above them, but clear responsibility for the password-only deletion form, which basic testing would reveal. Because TuJu's public-private ownership blurs accountability, engineers cannot assume someone else will act. They should recommend privacy-protecting designs and disclose risks under clause 1.04, even without the final say.
 
-Finally, our conclusions are limited by our evidence. We observed what TuJu shows users, not how their data is handled on its servers, so we could not reliably weigh the likelihood and severity of harms. As anticipated in Part 1, we therefore relied on Kantian deontology to set boundaries based on individuals' rights, rather than on consequences we could not verify.
+Finally, our conclusions are limited by our evidence. We observed what TuJu shows users, not how their data is handled on its servers, so we could not reliably weigh the likelihood and severity of harms. As anticipated in Part 1, we therefore relied on Kantian deontology to set boundaries based on individuals' rights, rather than on consequences we could not verify. Each theory also showed a weakness: utilitarianism depended on estimates we could not check, while Kantian deontology, applied strictly, could block even aggregated traffic data that benefits everyone. Unseen constraints, such as legal requirements or limited development time, may explain some of TuJu's choices, though not remove the duty in clause 1.03.
 
 [↑ Back to contents](#contents)
 
 ## 6. Recommendations for Improving Ethical Standing
 
-Our recommendations follow from the concerns identified above and the theories we applied to them. We distinguish technical changes TuJu's engineers can make from policy decisions that require LLM and Prosignal. Table 3 summarises them.
+We distinguish technical changes TuJu's engineers can make from policy decisions that require LLM and Prosignal, and rank them by urgency. Blurring comes first, because the feed exposes road users who never chose TuJu and cannot opt out. Deletion comes second, because Google users on iOS cannot exercise a right TuJu already promises. Consent and minimisation, which need policy decisions, follow. Table 3 summarises them.
 
 ### 6.1 Public CCTV Feed
 
@@ -289,7 +289,7 @@ TuJu's engineers should automatically blur number plates and faces before images
 
 ### 6.2 Consent and Secondary Data Uses
 
-LLM and Prosignal should offer separate consent for advertising, analytics and government data sharing, so users can decline each without losing navigation. Engineers should present the Privacy Policy and Terms before registration (clause 3.12) and make the App Store's "manage your privacy choices" link open real settings rather than the Deletion Policy (clause 1.06). For traffic planning, TuJu should share aggregated road-segment counts instead of identifiable journeys (clause 1.02). Kantian deontology supports users' right to refuse optional data uses, and utilitarianism finds little benefit for users when identity-linked advertising mainly serves operators and advertisers.
+LLM and Prosignal should offer separate consent for advertising, analytics and government data sharing, so users can decline each without losing navigation. Engineers should present the Privacy Policy and Terms before registration (clause 3.12) and make the App Store's "manage your privacy choices" link open real settings rather than the Deletion Policy (clause 1.06). For traffic planning, TuJu should share aggregated road-segment counts instead of identifiable journeys (clause 1.02). Planners would lose origin-to-destination detail, which a volunteer opt-in panel could supply. Kantian deontology supports users' right to refuse optional data uses, and utilitarianism finds little benefit for users when identity-linked advertising mainly serves operators and advertisers.
 
 ### 6.3 Data Minimisation and Retention
 
@@ -301,12 +301,12 @@ Engineers should let users who joined through Google or Apple confirm deletion t
 
 **Table 3. Summary of recommendations**
 
-| Issue | Recommendation | Who acts | Theory basis |
-| --- | --- | --- | --- |
-| 1. CCTV feed | • Blur plates and faces<br>• Warn when a feed is stale<br>• Disclose privacy risks | Engineers; operators | Both theories agree, for different reasons |
-| 2. Consent | • Separate opt-ins with a Decline option<br>• Show policies before sign-up<br>• Fix privacy-choices link<br>• Share road-segment counts | Operators decide; engineers build | Both theories agree |
-| 3. Minimisation | • Optional name and phone<br>• Accept foreign numbers<br>• Publish retention periods<br>• Explain anonymisation | Engineers; operators | Both theories agree |
-| 4. Deletion | • Provider or email verification<br>• State purpose of 30-day period<br>• Let users erase stored routes<br>• Confirm third-party deletion | Engineers; operators | Partial conflict, balanced |
+| Priority | Issue | Recommendation | Who acts | Theory basis |
+| :---: | --- | --- | --- | --- |
+| 1 | CCTV feed (6.1) | • Blur plates and faces<br>• Warn when a feed is stale<br>• Disclose privacy risks | Engineers; operators | Both theories agree, for different reasons |
+| 3 | Consent (6.2) | • Separate opt-ins with a Decline option<br>• Show policies before sign-up<br>• Fix privacy-choices link<br>• Share road-segment counts<br>• Opt-in panel for journey data | Operators decide; engineers build | Both theories agree |
+| 4 | Minimisation (6.3) | • Optional name and phone<br>• Accept foreign numbers<br>• Publish retention periods<br>• Explain anonymisation | Engineers; operators | Both theories agree |
+| 2 | Deletion (6.4) | • Provider or email verification<br>• State purpose of 30-day period<br>• Let users erase stored routes<br>• Confirm third-party deletion | Engineers; operators | Partial conflict, balanced |
 
 [↑ Back to contents](#contents)
 
