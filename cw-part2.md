@@ -27,7 +27,7 @@ TuJu affects far more people than its registered users. Following feedback on Pa
 | Stakeholder | Type | Issues | Effect | Evidence | Stated justification |
 |---|---|---|---|---|---|
 | Registered drivers | Direct | 2, 3 | Must accept bundled secondary uses; location kept with no stated period | Figs 1–4 | Service improvement and analytics (Privacy Policy) |
-| Social sign-in users | Direct (subgroup) | 4 | Deletion form asks for a password they never set | Fig 5 | None stated |
+| Social sign-in users | Direct (subgroup) | 4 | Deletion requires a password they never set (iOS: no route; Android: set one by email first) | Fig 5; Section 3.4 | None stated |
 | Non-Malaysian drivers | Direct (subgroup) | 3 | Email registration fixed to "MY" prefix | Fig 3 | None stated |
 | Civil servants | Direct (state-steered) | 2 | Waze banned under threat of disciplinary action; TuJu named as the alternative | Bernama (2026c, 2026d) | Data security against foreign misuse |
 | PM, NSC, Cabinet | Promoter | 2 | Pushed adoption at national scale | Bernama (2026b) | Data security and personal data protection |
@@ -41,7 +41,7 @@ TuJu affects far more people than its registered users. Following feedback on Pa
 
 ### 2.1 Registered Drivers
 
-Drivers want reliable information and control over their data. The consent screen offers only Continue (Figure 1), so a driver who only wants traffic updates must also accept advertising, analytics and government analysis, all linked to their identity (Figure 2; Issue 2). Their location history, which can reveal where they live and work, is kept with no stated period (Figure 4; Issue 3). Two subgroups fare worse. Social sign-in users can join with one tap but may be unable to leave, since the deletion form asks for a password they never created (Figure 5; Issue 4). Non-Malaysian drivers may be unable to register by email because of the fixed "MY" prefix (Figure 3), which pushes them towards social sign-in and the same deletion barrier.
+Drivers want reliable information and control over their data. The consent screen offers only Continue (Figure 1), so a driver who only wants traffic updates must also accept advertising, analytics and government analysis, all linked to their identity (Figure 2; Issue 2). Their location history, which can reveal where they live and work, is kept with no stated period (Figure 4; Issue 3). Two subgroups fare worse. Social sign-in users can join with one tap but may be unable to leave on iOS, since the deletion form asks for a password they never created (Figure 5; Issue 4). Android adds a detour through a password-reset email (Section 3.4). Non-Malaysian drivers may be unable to register by email because of the fixed "MY" prefix (Figure 3), which pushes them towards social sign-in and the same deletion barrier.
 
 ### 2.2 Civil Servants
 
@@ -63,7 +63,7 @@ The October events also affected the development team. The surge in users after 
 
 ### 2.5 Business Partners and Third Parties
 
-By early November 2026, TuJu's Navigation button opened Google Maps on both Android and iOS (Chee, 2026), a change made after our Part 1 tests on version 1.5.5. The state promoted TuJu to keep movement data away from Waze, a Google subsidiary, yet TuJu now hands drivers' navigation to Google directly. Its advertising, analytics and payment partners are unnamed (Figure 2; TuJu, 2023a), and the Deletion Policy does not say whether their copies are deleted (TuJu, 2023b; Issue 4).
+By early November 2026, TuJu's Navigation button opened Google Maps on both Android and iOS (Chee, 2026), a change made after our Part 1 tests on version 1.5.5 and confirmed in our Android test (Figure 8). The state promoted TuJu to keep movement data away from Waze, a Google subsidiary, yet TuJu now hands drivers' navigation to Google directly. Its advertising, analytics and payment partners are unnamed (Figure 2; TuJu, 2023a), and the Deletion Policy does not say whether their copies are deleted (TuJu, 2023b; Issue 4).
 
 ### 2.6 Indirect Stakeholders
 
@@ -79,29 +79,45 @@ Those who decide how TuJu works gain its benefits: the state gains traffic data 
 
 ## 3. Analysis Using the SE Code of Ethics
 
-We applied the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS Joint Task Force, 1999) to four decisions that affect people using Malaysia’s highways. Our Part 1 walkthrough mainly covered TuJu version 1.5.5 on iOS. The verdicts below concern the screens we used and the policies we read. Some duties, including how engineers report risks or handle confidential records, are only partly visible from outside the project.
+We applied the ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS Joint Task Force, 1999) to four decisions that affect people using Malaysia’s highways. Our Part 1 walkthrough covered TuJu version 1.5.5 on iOS, and on 8 December 2026 we repeated the key steps on TuJu version 2.0.4 for Android. We did not analyse app store reviews, as the October 2026 events provided more significant new evidence. The verdicts below concern the screens we used and the policies we read. Some duties, including how engineers report risks or handle confidential records, are only partly visible from outside the project.
 
 ### 3.1 Public CCTV Feed
 
-When we left one Traffic Cam feed and reopened it, the timestamp still read 26 October 2026, 05:42:57 (Figure 6). The timestamp lets a driver check the age of an image, but someone looking to see whether a queue has cleared could easily miss it. TuJu gave no warning that the picture might be stale. Under clause 1.03, an engineer approving the feed needs grounds for believing drivers can rely on it safely. Under clause 3.10, we would test what happens when a camera connection drops. On reopening the feed, could a driver tell that the last image was all TuJu had?
+When we left one Traffic Cam feed and reopened it, the timestamp still read 26 October 2026, 05:42:57 (Figure 6). The timestamp lets a driver check the age of an image, but someone looking to see whether a queue has cleared could easily miss it. TuJu gave no warning that the picture might be stale. Under clause 1.03, an engineer approving the feed needs grounds for believing drivers can rely on it safely. Under clause 3.10, we would test what happens when a camera connection drops. On reopening the feed, could a driver tell that the last image was all TuJu had? On Android in December, the feeds we opened were current, but one labelled “LIVE” showed a still image rather than video (Figure 9).
 
 A motorist caught on camera may never use the app, yet anyone viewing the feed can save the image. We could see vehicles. Whether a viewer could identify a particular driver remains uncertain. Under clause 1.04, an engineer who spots a readable plate should alert someone able to change the camera angle or mask the plate. The public documents we reviewed gave road users no indication of this risk. We could not verify what engineers reported to the operator.
 
+| <img src="images/fig1.png" alt="Figure 6: iOS Traffic Cam feed frozen at 26/10/2026 05:42:57" width="300"> | <img src="images/android-livecam.png" alt="Figure 9: Android Live Cam feed labelled “LIVE” but showing a still image" width="200"> |
+| :---: | :---: |
+| *Figure 6: iOS Traffic Cam feed frozen at 26/10/2026 05:42:57* | *Figure 9: Android Live Cam feed labelled “LIVE” but showing a still image* |
+
 ### 3.2 Consent and Secondary Data Uses
 
-After Apple sign-in, TuJu listed fifteen data categories and said information might be shared with a Malaysian government body for road-user analysis. The screen offered one button, “Continue” (Figure 1). The App Store label declared identity-linked uses including advertising (Figure 2). Its link for managing privacy choices opened the deletion policy. A driver following that link to switch off advertising would learn how to close the account instead. That mismatch is the clearest departure from clause 1.06 on fair communication.
+After Apple sign-in, TuJu listed fifteen data categories and said information might be shared with a Malaysian government body for road-user analysis. The screen offered one button, “Continue” (Figure 1). The same screen appeared after Google sign-in on Android, before the map. The App Store label declared identity-linked uses including advertising (Figure 2). Its link for managing privacy choices opened the deletion policy. A driver following that link to switch off advertising would learn how to close the account instead. That mismatch is the clearest departure from clause 1.06 on fair communication. Android's first screen does link to the Privacy Policy, but only as “By continuing, you agree” (Figure 10), so it informs without offering a choice.
 
-The iOS location prompt allowed us to refuse access or grant it once (Figure 4). Neither answer lets a driver say, “Use my location for directions, but leave it out of advertising.” That missing choice matters under clauses 1.03 and 3.12. Clause 1.02 also asks engineers to weigh the public benefit. Knowing where queues form could help other road users, but that benefit gives little reason to link advertising to a driver’s identity. The store label records the operator’s declaration. Our walkthrough did not establish which transfers took place.
+The iOS location prompt allowed us to refuse access or grant it once (Figure 4). On Android, TuJu did not prompt us at all, while Android's permission page showed the store declaration that it may share location data with third parties (Figure 11). Neither answer lets a driver say, “Use my location for directions, but leave it out of advertising.” That missing choice matters under clauses 1.03 and 3.12. Clause 1.02 also asks engineers to weigh the public benefit. Knowing where queues form could help other road users, but that benefit gives little reason to link advertising to a driver’s identity. The store label records the operator’s declaration. Our walkthrough did not establish which transfers took place.
+
+| <img src="images/fig4.png" alt="Figure 1: iOS “User Tracking Permission” screen listing fifteen data categories, with only a Continue button" width="200"> | <img src="images/android-login.png" alt="Figure 10: Android first screen, with the Privacy Policy linked only as “By continuing, you agree”" width="200"> | <img src="images/android-location.png" alt="Figure 11: Android location permission page declaring that TuJu may share location data with third parties" width="200"> |
+| :---: | :---: | :---: |
+| *Figure 1: iOS “User Tracking Permission” screen listing fifteen data categories, with only a Continue button* | *Figure 10: Android first screen, with the Privacy Policy linked only as “By continuing, you agree”* | *Figure 11: Android location permission page declaring that TuJu may share location data with third parties* |
 
 ### 3.3 Data Minimisation and Retention
 
-We reached the map using Apple’s Hide My Email without giving TuJu a phone number. Email registration required a full name and a number with a Malaysian prefix (Figure 3). TuJu’s own sign-in routes show that access to the map is possible with fewer details. The form gives no reason for requiring more. That makes the email route harder to justify under clause 3.12. It also creates a barrier under clause 1.07 for a visitor who relies on email registration and uses a foreign number.
+We reached the map using Apple’s Hide My Email without giving TuJu a phone number. Email registration required a full name and a number with a Malaysian prefix (Figure 3). After Google sign-in on Android, our account page listed the phone number as “Not set”. TuJu’s own sign-in routes show that access to the map is possible with fewer details. The form gives no reason for requiring more. That makes the email route harder to justify under clause 3.12. It also creates a barrier under clause 1.07 for a visitor who relies on email registration and uses a foreign number.
 
 TuJu’s location notice says it retains location data for analytics (Figure 4). Neither the notice nor the privacy policy gives a routine retention period. The policy’s assurance about anonymisation and aggregation covers information sent to mapping providers for navigation (TuJu, 2023a). A driver who taps “Allow Once” still has little basis for knowing how long TuJu will keep a journey for analysis. That weakens the case for authorisation under clause 3.13. Repeated journeys can reveal a home or workplace. The policy commits TuJu to safeguards against unauthorised access, consistent with clause 2.05. We could assess that commitment, but staff access records lay outside our walkthrough.
 
+<img src="images/fig6.png" alt="Figure 3: iOS email registration form with mandatory name and phone number, and a fixed “MY” prefix" width="200">
+
+*Figure 3: iOS email registration form with mandatory name and phone number, and a fixed “MY” prefix*
+
 ### 3.4 Account Deletion
 
-TuJu makes “Delete account” visible, gives users 30 days to reconsider and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy lists a web route and a support contact. We tested only the in-app route.
+TuJu makes “Delete account” visible, gives users 30 days to reconsider and makes the reason for leaving optional (TuJu, 2023b). The difficulty came after Google sign-in. The deletion form asked us to confirm a TuJu password we had never set (Figure 5). Verifying identity protects the account owner, but the form offered no way to confirm through Google. Under clauses 1.03 and 3.12, the owner needs a route they can actually complete. The policy also lists a web route and a support contact, which we did not test. Android adds a route: a Google user is emailed a link to set a password, then returns to finish (Figure 12). We completed deletion this way, and the final screen stated the recovery deadline clearly (Figure 13). However, the link arrived as an automated “Forgot Password” email saying TuJu had received a request to reset the password, with no mention of deletion (Figure 14). Under clause 1.06, a user could mistake it for an unrequested reset and ignore it.
+
+| <img src="images/fig10.png" alt="Figure 5: iOS deletion form asking for a password after Google sign-in" width="200"> | <img src="images/android-delete-confirm.png" alt="Figure 12: Android deletion screen asking Google sign-in users to set a password by email first" width="200"> | <img src="images/android-reset-email.png" alt="Figure 14: The Android deletion link, sent as an automated “Forgot Password” email" width="200"> |
+| :---: | :---: | :---: |
+| *Figure 5: iOS deletion form asking for a password after Google sign-in* | *Figure 12: Android deletion screen asking Google sign-in users to set a password by email first* | *Figure 14: The Android deletion link, sent as an automated “Forgot Password” email* |
 
 The recovery period gives TuJu a reason to retain a copy for 30 days. Any other use would need its own authorisation under clause 3.13. TuJu promises permanent deletion from its own system, leaving the fate of service-provider copies unclear (TuJu, 2023b).
 
@@ -112,13 +128,13 @@ One question carries over to Section 4. Suppose traffic planners want identifiab
 | Clause and duty | Verdict | Basis and scope |
 | --- | --- | --- |
 | 1.02 · Weigh interests against the public good | partly meets | Traffic analysis has a plausible public benefit. The tracking screen gives drivers no separate choice about secondary uses. |
-| 1.03 · Approve software on sound safety and privacy grounds | partly meets | The camera timestamp helps drivers judge freshness. A stale image without a warning and the password barrier weaken the case for approval. |
+| 1.03 · Approve software on sound safety and privacy grounds | partly meets | The camera timestamp helps drivers judge freshness. A stale image without a warning and the password barrier weaken the case for approval. Android's email route removes the barrier but adds steps. |
 | 1.04 · Disclose potential dangers to appropriate recipients | diverges | In user-facing disclosures, the feed gave no stale-image warning and the reviewed documents gave no notice of the privacy risk to motorists. Internal reporting remains unverified. |
-| 1.06 · Communicate fairly about software | diverges | The privacy-choices link takes users to account-deletion instructions. |
+| 1.06 · Communicate fairly about software | diverges | The privacy-choices link takes users to account-deletion instructions, and Android's deletion route arrives disguised as a “Forgot Password” email. |
 | 1.07 · Consider barriers to access | partly meets | Apple sign-in offers a route without a phone number. Email registration can exclude drivers with foreign numbers. |
 | 2.05 · Protect confidential information obtained at work (policy commitment) | aligns | In its privacy policy, TuJu commits to safeguarding data against unauthorised access. Staff handling of individual journey records remains unverified. |
 | 3.10 · Test, debug and review adequately (observed feed behaviour) | partly meets | On the freshness check in Figure 6, the timestamp remained visible but a stale-image warning was absent. This verdict concerns the observed behaviour. Test coverage is unknown. |
-| 3.12 · Respect the privacy of everyone affected | partly meets | Hide My Email and the iOS location choices give users some control. The bundled tracking screen and password-only deletion form limit it. |
+| 3.12 · Respect the privacy of everyone affected | partly meets | Hide My Email and the iOS location choices give users some control. The bundled tracking screen and the password requirement for deletion, a barrier on iOS and an extra step on Android, limit it. |
 | 3.13 · Use data only as properly authorised | partly meets | The notices explain navigation, analytics and the recovery period. They leave the scope of permission for retaining journey histories unclear. Actual downstream use remains unverified. |
 
 ## 4. Application of Ethical Theories
@@ -242,8 +258,6 @@ Chee, I. (2026) 'TuJu now redirects users to Google Maps for navigation purposes
 
 Golann, J.W., Bougher, L., Hall, R. and Espenshade, T.J. (2026) 'Sharing big video data: Ethics, methods, and technology', *Sociological Methods & Research*, 55(1), pp. 340–372. doi:10.1177/00491241241277524.
 
-Information Commissioner's Office (2023) *What is valid consent?* Available at: <https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/consent/what-is-valid-consent/> (Accessed: 25 November 2026).
-
 Kamal, H. (2026) 'TuJu must prove it protects users' data before replacing Waze – experts', *The Sun*, 22 October. Available at: <https://thesun.my/news/tuju-must-prove-it-protects-users-data-before-replacing-waze-experts> (Accessed: 25 November 2026).
 
 Kant, I. (1998) *Groundwork of the Metaphysics of Morals*. Translated by M. Gregor. Cambridge: Cambridge University Press. (Originally published 1785).
@@ -274,32 +288,25 @@ Woods, L. (2017) 'Automated number plate recognition: Data retention and the pro
 
 ## Appendix A: Screenshot Evidence
 
-All screenshots were taken on TuJu version 1.5.5 for iOS. Personal details are redacted.
+This appendix contains the figures not shown in Section 3. Figures 1–7 were taken on TuJu version 1.5.5 for iOS in October 2026, and Figures 8–14 on TuJu version 2.0.4 for Android on 8 December 2026. Personal details are redacted.
 
-<img src="images/fig4.png" alt="Figure 1: User Tracking Permission screen with only a Continue button" width="250">
 
-*Figure 1: "User Tracking Permission" screen listing fifteen data categories, with only a Continue button*
+<img src="images/fig5.png" alt="Figure 2: iOS App Store privacy label declaring data used for advertising, analytics and personalisation, linked to identity" width="250">
 
-<img src="images/fig5.png" alt="Figure 2: App Store privacy label" width="250">
+*Figure 2: iOS App Store privacy label declaring data used for advertising, analytics and personalisation, linked to identity*
 
-*Figure 2: App Store privacy label declaring data used for advertising, analytics and personalisation, linked to identity*
+<img src="images/fig7.png" alt="Figure 4: iOS location permission explanation stating that location data is retained for analytics" width="250">
 
-<img src="images/fig6.png" alt="Figure 3: Email registration form" width="250">
+*Figure 4: iOS location permission explanation stating that location data is retained for analytics*
 
-*Figure 3: Email registration form with mandatory name and phone number, and a fixed "MY" prefix*
+<img src="images/fig2.png" alt="Figure 7: iOS Traffic Cam camera list" width="250">
 
-<img src="images/fig7.png" alt="Figure 4: Location permission explanation" width="250">
+*Figure 7: iOS Traffic Cam camera list*
 
-*Figure 4: Location permission explanation stating that location data is retained for analytics*
+<img src="images/android-navigation.png" alt="Figure 8: Android Navigation button handing navigation to Google Maps" width="250">
 
-<img src="images/fig10.png" alt="Figure 5: Password-only deletion form" width="250">
+*Figure 8: Android Navigation button handing navigation to Google Maps*
 
-*Figure 5: Deletion form asking for a password after Google sign-in*
+<img src="images/android-deleted.png" alt="Figure 13: Android confirmation stating the 30-day recovery deadline" width="250">
 
-<img src="images/fig1.png" alt="Figure 6: Traffic Cam feed frozen at 26/10/2026 05:42:57" width="450">
-
-*Figure 6: Traffic Cam feed frozen at 26/10/2026 05:42:57*
-
-<img src="images/fig2.png" alt="Figure 7: Traffic Cam camera list" width="250">
-
-*Figure 7: Traffic Cam camera list*
+*Figure 13: Android confirmation stating the 30-day recovery deadline*
