@@ -163,7 +163,7 @@ TuJu makes “Delete account” visible, gives users 30 days to reconsider and m
 | *Figure 5: iOS deletion form asking for a password after Google sign-in* | *Figure 12: Android deletion screen asking Google sign-in users to set a password by email first* | *Figure 14: The Android deletion link, sent as an automated “Forgot Password” email* |
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph IOS["iOS 1.5.5"]
         direction TB
         A1["Delete account"] --> A2["Asked to confirm a TuJu password"]
