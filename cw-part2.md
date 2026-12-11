@@ -238,7 +238,7 @@ Utilitarianism (Mill, 1863) supports strict data minimisation: collecting and re
 
 Both theories condemn indefinite data retention and open-ended phrasing: utilitarianism because excess data magnifies breach harm without proportional social gain, and Kant because vague terms deprive users of the transparency needed for autonomous consent.
 
-### 4.4 Account Deletion
+### 4.4 User Control and Account Deletion
 
 *SE Code clauses: 1.03, 2.05, 3.12, 3.13*
 
