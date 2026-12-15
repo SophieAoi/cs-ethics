@@ -2,13 +2,13 @@
 
 **COMP3041 Professional Ethics – Group O**
 
-| Name | StudentID |
-| --- | --- |
-| Sophie Tejasukmana Onuki | 20718618 |
-| Xin Nie Yew | 20615031 |
-| Zhi Jian Tsen | 20703544 |
-| Shajalal Mosharof | 20573337 |
-| Raihan Harris Mohammad | 20590948 |
+| Name |
+| --- |
+| Sophie Tejasukmana Onuki |
+| Xin Nie Yew | 
+| Zhi Jian Tsen |
+| Shajalal Mosharof | 
+| Raihan Harris Mohammad | 
 
 ---
 
